@@ -101,7 +101,7 @@ Pseudo-Pagages' name should be using plural to focus on the consolidation aspect
 ### 8 Variable naming
 * a) camelCase starting with lower case
 * b) local variables are not required to be descriptive e.g. "i" for loop iterator or "tmp" for a temporary value are sufficient
-* c) gloabal variables (e.g. function parameter) are required to be descreptive
+* c) global variables (e.g. function parameter) are required to be descreptive
 * d) Hints about variable type - Hungarian notation
     * Should *not* be used by default, since the notation is not common in the Linux development community
 
