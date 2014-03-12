@@ -96,7 +96,7 @@ Pseudo-Pagages' name should be using plural to focus on the consolidation aspect
 * b) should be defined in a matching package's .h file
 * c) desired to be prefixed and clearly destinguaishable
 * d) Enums are preferred when defining several related constants.
-* e) List of available pre-compiler switches is available here [TODO link]
+* e) List of available pre-compiler switches is available [here](Precompiler switches)
 
 ### 8 Variable naming
 * a) camelCase starting with lower case
