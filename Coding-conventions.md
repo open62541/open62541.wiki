@@ -38,7 +38,7 @@ Pseudo-Pagages' name should be using plural to focus on the consolidation aspect
 * a) every file starts with a prefix UA_ followed by the package name
  
 `examples UA_encoder.c, UA_securityLayer.c, UA_builtinDatatypes.c`
-*b) source files are located in the /src folder
+* b) source files are located in the /src folder
 * c) source files can be further aggreagated on the file-system level
 ```
 	examples: /src/.
@@ -52,10 +52,6 @@ Pseudo-Pagages' name should be using plural to focus on the consolidation aspect
                   ...
 ```
 	NOTE: file-system organization *is not* reflected in the source code
-
-* d) builtin datatypes do not have a package name
-
-`examples: UA_Int32, UA_Int64`
 
 ### 3 Header files
 * a) Header files are stored in the /include folder and have the same name as .c files
