@@ -87,6 +87,8 @@ Pseudo-Pagages' name should be using plural to focus on the consolidation aspect
 	
 	`example: UA_Int32, UA_Int64`
 
+* d) struct types are prefixes with `T_`
+
 ### 7 Constants, enums, defines
 * a) are all CAPITAL
 * b) should be defined in a matching package's .h file
