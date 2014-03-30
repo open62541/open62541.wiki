@@ -4,6 +4,7 @@ open62541 is a plain makefile based c-project that can be maintained perfectly f
 Make sure that the following two plugins are installed:
 * EGit - for staging, committing, pushing and pulling from github
 * autoconftool - to run the autoconf
+
 These plugins should be part of your Eclipse/CDT-Environment however sometimes the egit buttons are not enabled.
-# Getting started
+## Getting started
 
