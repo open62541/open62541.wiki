@@ -7,3 +7,4 @@ Welcome to the Open62541 wiki!
 * [Coding conventions](Coding conventions)
 * [Eclipse CDT](Eclipse CDT)
 * [Precompiler switches](Precompiler switches)
+* [Unit tests](Unit tests)
