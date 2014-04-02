@@ -1,4 +1,4 @@
-inspired by `http://vimeo.com/53581800` and other sources
+inspired by `http://vimeo.com/53581800`, `http://blog.stevensanderson.com/2009/08/24/writing-great-unit-tests-best-and-worst-practises/` and other fine sources
 # Purpose of unit tests
 * high internal quality
 * not necessarily end-to-end (external quality)
