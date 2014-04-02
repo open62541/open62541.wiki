@@ -1,4 +1,4 @@
-inspired by `http://vimeo.com/53581800`, `http://blog.stevensanderson.com/2009/08/24/writing-great-unit-tests-best-and-worst-practises/` and other fine sources
+inspired by material from [http://vimeo.com/53581800](Tomasz Kaczanowski), [http://blog.stevensanderson.com/2009/08/24/writing-great-unit-tests-best-and-worst-practises/](Steven Sanderson) and other fine sources
 # Purpose of unit tests
 * high internal quality
 * not necessarily end-to-end (external quality)
@@ -28,3 +28,19 @@ inspired by `http://vimeo.com/53581800`, `http://blog.stevensanderson.com/2009/0
 ## Test method names are important
 * Use describing names! A good name tells which part of the system fails if the test fails. 
 * UA_DateTime_test tells nothing, use something like UA_DateTime_calcSize_NullArgumentShouldReturnStorageSize 
+
+# How to structure tests cases, suites and packages
+
+## test case
+A test case is the smallest unit of testing. It checks for a specific response to a particular set of inputs [https://docs.python.org/2/library/unittest.html#unittest.TestCase], see section _concentrate_.
+
+## test suite
+A test suite is a collection of test cases, test suites, or both. It is used to aggregate tests that should be *executed together* [https://docs.python.org/2/library/unittest.html#unittest.TestCase]
+
+## test package
+A test package is a build target for an executable in the tests-directory. 
+
+If you want to introduce a new abstract data type such as a list or a namespace you might want to start with specifying the normative behavior in a corresponding test package (Test Driven Development).
+
+
+
