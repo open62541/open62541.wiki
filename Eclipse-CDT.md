@@ -1,7 +1,7 @@
 open62541 is a plain makefile based c-project that can be maintained perfectly from the command line. If you prefer to work with an IDE, then Eclipse/CDT is the perfect choice for coding and contributing to open62541. The following tutorial assumes that you are familiar with the basic concepts of Eclipse/CDT.
 
 ##  plugin requirements
-Make sure that the following two plugins are installed:
+Make sure that the following plugins are installed:
 * EGit - for staging, committing, pushing and pulling from github
 * autoconftool - to run the autoconf
 
@@ -39,6 +39,8 @@ You need to repeat this everytime when you or others changed essential pieces of
 ## Cooperating in a distributed team 
 Git is a great repository for distributed teams and automates a lot of tasks. However, some basic rules makes the cooperation much more easier.
 
+### Working on the main repository
+
 1. Pull before you start, that is get the latest changes via `project context menu->Team->Pull`. Most often the dialog will tell you "Nothing to update".  
 2. Commit often (`project context menu->Team->Show in history`. Commits stay local until you push, so nobody else will be effected but you can easily go back and compare with previous changes. `project context menu->Team->Show in history` provides a great view!
   
@@ -47,4 +49,36 @@ Once your contribution is ready, that is everything compiles and make check does
 2. Resolve any conflicts, commit, make check, pull 
 3. Push (`project context menu->Team->Remote->Push`)
 
+
+### Working on a fork
+In case of large or risky work packages it makes pefect sense to work with a fork. To make the reintegration of your fork as smooth as possible you might want to continously merge in the developments in the main repository. First let's have a view on managing this via the command line:
+ 
+1. Create your fork
+	This is best done via the fork-button on the website
+		
+2. clone the fork 
+	```bash
+	$ git clone https://github.com/uleon/open62541.git
+	```
+	
+3. configure remotes
+	```bash
+	$ cd open62541
+	$ git remote add upstream https://github.com/uleon/open62541.git
+	$ git fetch upstream
+	```
+
+4. push commits to the fork
+	```bash
+	$ git push origin master
+	```
+
+5. fetch in upstream changes
+	```bash
+	git fetch upstream
+	git merge upstream/master
+	```
+
+6. pull request
+	this will be done online in your fork, in our example uleon/62541. There is a green compare & review button. 
 
