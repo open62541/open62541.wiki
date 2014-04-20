@@ -98,3 +98,5 @@ In Eclipse this is quite simple:
 	
 	b. Then configure the push-path
 
+3. Afterwards you can simply update from upstream via the _Git Repository_ view.  Simply select `fetch` from the context-menu of `Remotes \ upstream` 
+
