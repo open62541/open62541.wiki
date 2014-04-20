@@ -51,7 +51,10 @@ Once your contribution is ready, that is everything compiles and make check does
 
 
 ### Working on a fork
-In case of large or risky work packages it makes pefect sense to work with a fork. To make the reintegration of your fork as smooth as possible you might want to continously merge in the developments in the main repository. First let's have a view on managing this via the command line:
+In case of large or risky work packages it makes pefect sense to work with a fork. To make the reintegration of your fork as smooth as possible you might want to continously merge in the developments in the main repository.
+ 
+#### command line
+First let's have a view on managing this via the command line:
  
 1. Create your fork:
 	
@@ -82,4 +85,16 @@ In case of large or risky work packages it makes pefect sense to work with a for
 
 6. pull request
 	this will be done online in your fork, in our example uleon/62541. There is a green compare & review button. 
+
+#### Eclipse eGit-Plugin
+
+In Eclipse this is quite simple: 
+
+1. Get the project from the fork just as we did it before (see section _import project from github)_
+
+2. Add the master repository to the remotes, that is open the _Git Repositories_ view via `project context menu->Team->Show in Repositories View`
+
+	a. Add a remote via `Remotes context menu->Create Remote`. Enter e.g. *upstream* for remote name. Check _Configure Fetch_.
+	
+	b. Then configure the push-path
 
