@@ -12,8 +12,9 @@ If you use Kepler, these plugins should already be part of your Eclipse/CDT-Envi
 1. Open import dialog via `File -> Import...`
 2. Select `Git / Projects from Git`, then `Next>`
 3. Select `Clone URI`, then `Next>` ( Do not press Finish here, you need to clone first)
-4. Enter *https://github.com/acplt/open62541.got* as _URI_ (_Host_ and _Repository Path_ will be auto-filled), your _User_ and your _Password_, then `Next>`
- ![](ImportProjectFromGit.png)
+4. Enter *https://github.com/acplt/open62541.git* as _URI_ (_Host_ and _Repository Path_ will be auto-filled), your _User_ and your _Password_, then `Next>`
+
+	![](ImportProjectFromGit.png)
 5. Select the branch `master`, then `Next`
 6. Perhaps change the _Local Directory_ but remember the location, you will need it in step 9 and to setup the makefiles. Proceed with `Next>`
 7. Select the radio button `Use the New Project wizard`, then `Finish`
