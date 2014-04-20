@@ -13,7 +13,7 @@ If you use Kepler, these plugins should already be part of your Eclipse/CDT-Envi
 2. Select `Git / Projects from Git`, then `Next>`
 3. Select `Clone URI`, then `Next>` ( Do not press Finish here, you need to clone first)
 4. Enter //URI// (//Host// and //Repository Path// will be auto-filled), your //User// and your //Password//, then `Next>`
- ![](aa)
+ ![](ImportProjectFromGit.png)
 5. Select the branch `master`, then `Next`
 6. Perhaps change the //Local Directory// but remember the location, you will need it in step 9 and to setup the makefiles. Proceed with `Next>`
 7. Select the radio button `Use the New Project wizard`, then `Finish`
@@ -100,4 +100,5 @@ In Eclipse this is quite simple:
 	b. Then configure the push-path
 
 3. Afterwards you can simply update from upstream via the _Git Repository_ view.  Simply select `fetch` from the context-menu of `Remotes \ upstream` 
+ ![](EclipseFetchUpstream.png)
 
