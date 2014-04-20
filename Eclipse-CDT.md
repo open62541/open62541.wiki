@@ -12,21 +12,21 @@ If you use Kepler, these plugins should already be part of your Eclipse/CDT-Envi
 1. Open import dialog via `File -> Import...`
 2. Select `Git / Projects from Git`, then `Next>`
 3. Select `Clone URI`, then `Next>` ( Do not press Finish here, you need to clone first)
-4. Enter //URI// (//Host// and //Repository Path// will be auto-filled), your //User// and your //Password//, then `Next>`
+4. Enter *https://github.com/acplt/open62541.got* as _URI_ (_Host_ and _Repository Path_ will be auto-filled), your _User_ and your _Password_, then `Next>`
  ![](ImportProjectFromGit.png)
 5. Select the branch `master`, then `Next`
-6. Perhaps change the //Local Directory// but remember the location, you will need it in step 9 and to setup the makefiles. Proceed with `Next>`
+6. Perhaps change the _Local Directory_ but remember the location, you will need it in step 9 and to setup the makefiles. Proceed with `Next>`
 7. Select the radio button `Use the New Project wizard`, then `Finish`
 8. Select `C/C++ / Makefile Project with Existing Code`, then `Next>`
-9. Provide a Project Name, e.g. open62541 and enter the //Existing Code Location// which was the //Local Directory// in step 6. Select `GNU Autotools Toolchain`. Press `Finish`
+9. Provide a Project Name, e.g. open62541 and enter the _Existing Code Location_ which was the _Local Directory_ in step 6. Select `GNU Autotools Toolchain`. Press `Finish`
 
 ### Setup the makefiles (outside Eclipse)
-Before inspecting files or building the project you might want run the autotools. Open a terminal window and go to the local workspace (see step 6 of previous activity)
+Before inspecting files or building the project you should run the autotools. Open a terminal window and go to your local copy (see step 6 of previous activity)
 ```bash
 $ ./autogen
 $ ./configure --enable-debug=yes
 ```
-You need to repeat this everytime when you or others changed essential pieces of the makefiles.
+You might want to repeat this everytime when you or others changed essential pieces of the autotool files, that is Makefile.am or configure.ac.
 
 ### Build the project
 1. Refresh the project by pressing F5 or selecting `Refresh` in the context menu of the project root in the Project Explorer
@@ -34,22 +34,23 @@ You need to repeat this everytime when you or others changed essential pieces of
 3. Refresh again (F5) and rebuild the C/C++ Index (`project context menu->Index->Rebuild`)
 
 ### Run the unit tests
-1. Add target check by `project context menu->Make Targets->Create`. Take care to have the project root activated and enter //Target Name// as "check" (w/o apostrophes).
-2. `Shift+F9` or `project context menu->Make Targets->Build...` will run the tests, you will see the results in the console. The last target build can be repeated by simply pressing `F9`.
+1. Add target check by `project context menu->Make Targets->Create`. Take care to have the project root activated and enter *check* for _Target Name_.
+2. `Shift+F9` or `project context menu->Make Targets->Build...` will run the tests, you will see the results in the console. Once you've built a target, the last target build can be repeated by simply pressing `F9`.
 
 ## Cooperating in a distributed team 
-Git is a great repository for distributed teams and automates a lot of tasks. However, some basic rules makes the cooperation much more easier.
+Git is a great repository for distributed teams and automates a lot of merging tasks. Still working on the basar sometimes sucks, therefore sticking to some basic rules makes the cooperation much more easier.
 
 ### Working on the main repository
 
-1. Pull before you start, that is get the latest changes via `project context menu->Team->Pull`. Most often the dialog will tell you "Nothing to update".  
-2. Commit often (`project context menu->Team->Show in history`. Commits stay local until you push, so nobody else will be effected but you can easily go back and compare with previous changes. `project context menu->Team->Show in history` provides a great view!
+1. *Pull before coding* - that is get the latest changes via `project context menu->Team->Pull` before you start your own work. Most often the dialog will tell you "Nothing to update".
   
-Once your contribution is ready, that is everything compiles and make check does not fail any more, you might want to push it back into the remote repository on github. 
-1. Pull (`project context menu->Team->Pull`) before you push. 
-2. Resolve any conflicts, commit, make check, pull 
-3. Push (`project context menu->Team->Remote->Push`)
+2. *Commit often* - this is easy enough, use `project context menu->Team->Show in history` or Ctrl-#. Commits stay local until you push, so nobody else will be effected but you can easily go back and compare with your previous changes. `project context menu->Team->Show in history` provides a great view on the project history.
 
+3. *Do not break the build* - Once your contribution is ready, that is _make all_ or build  ompiles everything nicely and _make check_ does not fail any more, you might want to push your work back into the remote repository on github. Because others might have been faster proceed as follows
+
+	a. Pull (`project context menu->Team->Pull`) before you push. 
+	b. Resolve any conflicts, commit, make check, pull 
+	c. Push (`project context menu->Team->Remote->Push`)
 
 ### Working on a fork
 In case of large or risky work packages it makes pefect sense to work with a fork. To make the reintegration of your fork as smooth as possible you might want to continously merge in the developments in the main repository.
