@@ -54,7 +54,7 @@ Once your contribution is ready, that is everything compiles and make check does
 In case of large or risky work packages it makes pefect sense to work with a fork. To make the reintegration of your fork as smooth as possible you might want to continously merge in the developments in the main repository. First let's have a view on managing this via the command line:
  
 1. Create your fork
-	This is best done via the fork-button on the website
+	!This is best done via the fork-button on the website
 		
 2. clone the fork 
 	```bash
