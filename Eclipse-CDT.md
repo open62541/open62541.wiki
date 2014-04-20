@@ -38,6 +38,7 @@ You need to repeat this everytime when you or others changed essential pieces of
 
 ## Cooperating in a distributed team 
 Git is a great repository for distributed teams and automates a lot of tasks. However, some basic rules makes the cooperation much more easier.
+
 1. Pull before you start, that is get the latest changes via `project context menu->Team->Pull`. Most often the dialog will tell you "Nothing to update".  
 2. Commit often (`project context menu->Team->Show in history`. Commits stay local until you push, so nobody else will be effected but you can easily go back and compare with previous changes. `project context menu->Team->Show in history` provides a great view!
   
