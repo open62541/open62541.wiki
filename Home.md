@@ -8,3 +8,4 @@ Welcome to the Open62541 wiki!
 * [Eclipse CDT](Eclipse CDT)
 * [Precompiler switches](Precompiler switches)
 * [Unit tests](Unit tests)
+* [Current Agenda] (https://docs.google.com/document/d/1hhQm5QEIGzbmlPnWCsSy0k9ZLXDpuFZaHv-3CXoMUek/edit?usp=sharing)
