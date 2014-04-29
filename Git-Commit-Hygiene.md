@@ -3,5 +3,5 @@
 3. Use ```git add -p <filename>``` to select only those changes in files that are really required for the commit.
 4. Use ```rebase -i <commit-hash>``` to combine multiple (local) commits into one commit before pushing. And to apply cleanup fixes like "repair broken testing". With ```rebase -i HEAD~3``` the scope is on the last 3 commits of the branch. Do this especially before pushing a review request to master.
 5. Read popular best practices on the interwebs. Such as
-* http://www.reviewboard.org/docs/codebase/dev/git/clean-commits/
-* http://blog.ericbmerritt.com/2011/09/21/commit-hygiene-and-git.html
+   * http://www.reviewboard.org/docs/codebase/dev/git/clean-commits/
+   * http://blog.ericbmerritt.com/2011/09/21/commit-hygiene-and-git.html
