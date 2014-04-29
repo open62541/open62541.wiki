@@ -24,7 +24,7 @@ If you use Kepler, these plugins should already be part of your Eclipse/CDT-Envi
 ### Setup the makefiles (outside Eclipse)
 Before inspecting files or building the project you should run the autotools. Open a terminal window and go to your local copy (see step 6 of previous activity)
 ```bash
-$ ./autogen
+$ ./autogen.sh
 $ ./configure --enable-debug=yes
 ```
 You might want to repeat this everytime when you or others changed essential pieces of the autotool files, that is Makefile.am or configure.ac.
