@@ -7,7 +7,7 @@ Make sure that the following plugins are installed:
 
 If you use Kepler, these plugins should already be part of your Eclipse/CDT-Environment.
 
-REMINDER: The plugins that are also necessary, can be found here: https://github.com/acplt/open62541/blob/master/README.md
+REMINDER: The dependencies that are also necessary, can be found here: https://github.com/acplt/open62541/blob/master/README.md
 
 ## Getting started
 ### Import project from github
