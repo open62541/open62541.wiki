@@ -1,0 +1,7 @@
+1. Use (local) branches when working on multiple features in parallel. Don't mix features/topics in fruit-salad commits.
+2. Set remote branches to ```git pull --rebase``` automatically using ```git config --global branch.autosetuprebase always```. Individual branches can be set using ```git config branch.<branch>.rebase true```. This prevents these additional "Merge branch 'master' of https://github.com/acplt/open62541" commits from being introduced.
+3. Use ```git add -p <filename>``` to select only those changes in files that are really required for the commit.
+4. Use ```rebase -i <commit-hash>``` to combine multiple (local) commits into one commit before pushing. And to apply fixes last "clean up last commit". With ```rebase -i HEAD~3``` the scope is on the last 3 commits of the branch.
+5. Read popular best practices on the interwebs. Such as
+* http://www.reviewboard.org/docs/codebase/dev/git/clean-commits/
+* http://blog.ericbmerritt.com/2011/09/21/commit-hygiene-and-git.html
