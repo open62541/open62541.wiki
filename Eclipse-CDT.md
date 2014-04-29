@@ -54,7 +54,7 @@ Git is a great repository for distributed teams and automates a lot of merging t
 	c. Push (`project context menu->Team->Remote->Push`)
 
 ### Working on a fork
-In case of large or risky work packages it makes pefect sense to work with a fork. To make the reintegration of your fork as smooth as possible you might want to continously merge in the developments in the main repository.
+In case of large or risky work packages it makes perfect sense to work with a fork. To make the reintegration of your fork as smooth as possible you might want to continously merge in the developments in the main repository.
  
 #### command line
 First let's have a view on managing this via the command line:
