@@ -9,4 +9,5 @@ Welcome to the Open62541 wiki!
 * [Eclipse CDT](Eclipse CDT)
 * [Precompiler switches](Precompiler switches)
 * [Unit tests](Unit tests)
+* [Git-Commit-Hygiene](Git-Commit-Hygiene)
 * [Current Agenda] (https://docs.google.com/document/d/1-CRg92xL-SawPccv2NPu-jn2gfKT9CxvZszTFn1JO3Y/edit?usp=sharing)
