@@ -41,22 +41,27 @@ You might want to repeat this everytime when you or others changed essential pie
 2. `Shift+F9` or `project context menu->Make Targets->Build...` will run the tests, you will see the results in the console. Once you've built a target, the last target build can be repeated by simply pressing `F9`.
 
 ## Cooperating in a distributed team 
-Git is a great repository for distributed teams and automates a lot of merging tasks. Still working on the basar sometimes sucks, therefore sticking to some basic rules makes the cooperation much more easier.
+Git is a great repository for distributed teams and automates a lot of merging tasks. Working on an fast and ever moving agile open source project sometimes sucks, therefore sticking to some basic rules makes the cooperation much more easier.
 
 ### Working on the main repository
 
-1. *Pull before coding* - that is get the latest changes via `project context menu->Team->Pull` before you start your own work. Most often the dialog will tell you "Nothing to update".
+1. *Pull before coding* - that is get, the latest changes via `project context menu->Team->Pull` before you start your own work. Most often the dialog will tell you "Nothing to update".
+
+2. *Create a temporary branch* - as changes tend to become more and more complex it makes perfect sense to create a branch even for smaller work items. `Project context menu->Team->Switch to->New Branch...` is the menu navigation path to create a new branch. The name of the branch must not have spaces. If you like to work on more than one issue simultaneously you might want to maintain more than one branch, no problem for eclipse. `Project context menu->Team->Switch to-` allows you to easily switch between the branches.
   
-2. *Commit often* - this is easy enough, use `project context menu->Team->Show in history` or Ctrl-#. Commits stay local until you push, so nobody else will be effected but you can easily go back and compare with your previous changes. `project context menu->Team->Show in history` provides a great view on the project history.
+3. *Commit often* - this is easy enough, use `project context menu->Team->Commit` or Ctrl-#. Commits stay local until you push, so nobody else will be effected but you can easily go back or compare with your previous changes. `project context menu->Team->Show in history` provides a great view on the project history. 
 
-3. *Do not break the build* - Once your contribution is ready, that is _make all_ or build  ompiles everything nicely and _make check_ does not fail any more, you might want to push your work back into the remote repository on github. Because others might have been faster proceed as follows
+4. *Stay in touch* - others are working as well. To make the integration of your work into the main thread much more easier it is highly recommended to regularly merge in the changes in the master branch. `project context menu->Team->Fetch from Upstream`is your friend.
 
-	a. Pull (`project context menu->Team->Pull`) before you push. 
-	b. Resolve any conflicts, commit, make check, pull 
-	c. Push (`project context menu->Team->Remote->Push`)
+4. *Do not break the build* - Once your contribution is ready, that is _make all_ or build compiles everything nicely and _make check_ does not fail any more, you might want to push your branch back into the remote repository on github. Because others might have been faster proceed as follows
+
+	a. Fetch (`project context menu->Team->Fetch from Upstream`) before you push. 
+	b. Resolve any conflicts, commit, make check, fetch, make check
+	c. TODO: Describe how to rebase (see https://github.com/acplt/open62541/issues/66) 
+	d. Eventually push the branch (`project context menu->Team->Push Branch`)
 
 ### Working on a fork
-In case of large or risky work packages it makes perfect sense to work with a fork. To make the reintegration of your fork as smooth as possible you might want to continously merge in the developments in the main repository.
+In case of large or risky work packages it makes perfect sense to work with a fork. To make the reintegration of your fork as smooth as possible you might want to continuously merge in the developments in the main repository.
  
 #### command line
 First let's have a view on managing this via the command line:
