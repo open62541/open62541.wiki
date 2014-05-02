@@ -39,25 +39,20 @@ Pseudo-Pagages' name should be using plural to focus on the consolidation aspect
  
 `examples ua_encoder.c, ua_transport_binary.c, ua_basictypes.c`
 * b) source files are located in the /src folder
-* c) source files can be further aggreagated on the file-system level
+* c) source files can be further aggreagated on the file-system level, e.g.
 ```
-	examples: /src/.
-                  ua_encoder.c
-                  ...
-                 /src/util/.
-                       ua_indexedList.c
-                       ua_list.c 
-                 /examples/src/.
-                       networklayer.c
-                  ...
+	/src/.
+		ua_encoder.c
+		...	
+	 +--	util/.
+			ua_indexedList.c
+			...
 ```
 	NOTE: file-system organization *is not* reflected in the source code
 
 ### 3 Header files
 * a) Header files are stored in the /include folder and have the same name as .c files
-* b) /include folder is flat /src folder e.g. it does not contain /misc and /net subdirectories
-* c) for convenience UA_config.h containing all shared includes is provided that should be *always included first* from .c files
-* d) for convenience UA_abbr.h is provided (c.f. Abbreviations)
+* b) /include folder is a flattend /src folder e.g. it does not contain subdirectories
 
 ### 4 Methods and instances
 * a) methods and instances are prefixed with UA_packageName
@@ -67,12 +62,11 @@ Pseudo-Pagages' name should be using plural to focus on the consolidation aspect
 	`example: UA_Int32_calculateSize`
 
 * c) using const in method definition is welcomed to indicate in- and out- variables
-* d) In- variables should be always *in front* of the out- variables
+* d) In- variables should be always *in front* of the out- variables in argumentlists
 
 ### 5 Abbreviations
-* a) In order to reduce line-length abbrevitions can be used for frequently-used functions
-* b) Abbreviations are contained in /include/UA_abbr.h and open an own naming space (yes, we use pre-compiler)
-* c) Abbreviations are always capitalized (c.f. 7)
+* a) In order to reduce line-length abbreviations can be used for frequently-used functions
+* b) Abbreviations are always capitalized (c.f. 7)
 
 	`examples: SL_SEND for UA_securityLayer_send`
 	`examples: INT32_SIZE for UA_Int32_calculateSize`
@@ -81,25 +75,23 @@ Pseudo-Pagages' name should be using plural to focus on the consolidation aspect
 * a) types are prefixed with UA_packageName
 * b) types are CamelCased starting with *upper* case
 
-	`examples: UA_encoder_EncoderStruct`
+	`examples: UA_ResponseHeader`
 
 * c) builtin datatypes do not have package name
 	
 	`example: UA_Int32, UA_Int64`
 
-* d) struct types are prefixes with `T_`
-
 ### 7 Constants, enums, defines
 * a) are all CAPITAL
 * b) should be defined in a matching package's .h file
-* c) desired to be prefixed and clearly destinguaishable
+* c) desired to be prefixed and clearly distinguishable
 * d) Enums are preferred when defining several related constants.
 * e) List of available pre-compiler switches is available [here](Precompiler switches)
 
 ### 8 Variable naming
 * a) camelCase starting with lower case
 * b) local variables are not required to be descriptive e.g. "i" for loop iterator or "tmp" for a temporary value are sufficient
-* c) global variables (e.g. function parameter) are required to be descreptive
+* c) global variables (e.g. function parameter) are required to be descriptive
 * d) Hints about variable type - Hungarian notation
     * Should *not* be used by default, since the notation is not common in the Linux development community
 
