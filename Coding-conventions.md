@@ -44,7 +44,7 @@ Pseudo-Pagages' name should be using plural to focus on the consolidation aspect
 	/src/.
 		ua_encoder.c
 		...	
-	 +--	util/.
+		util/.
 			ua_indexedList.c
 			...
 ```
