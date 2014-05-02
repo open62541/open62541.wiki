@@ -26,29 +26,29 @@ Rewriting formulas without a comment is evil and should be refactored immedia	te
 
 ### 1 Packages:
 * a) "Package" = organizational element to aggregate methods, types, constants.
-* b) Package are camelCased, lowercase and in singular formal
+* b) Package are underline-aggregated or CamelCased, lowercase and in singular formal
 
-`examples: securityLayer, encoder, linkedList`
+`examples: services_view, encoder, linkedList`
 * c) Pseudo-Packages can be used for consolidation reasons (e.g. enclose dozens built-in types)
 Pseudo-Pagages' name should be using plural to focus on the consolidation aspect
 
-`examples: builtinDatatypes to aggregate all the possible calculateSize functions`	
+`examples: basictypes to aggregate all the hand coded basic types`	
 
 ### 2 Source file organization:
-* a) every file starts with a prefix UA_ followed by the package name
+* a) every file starts with a prefix ua_ followed by the package name
  
-`examples UA_encoder.c, UA_securityLayer.c, UA_builtinDatatypes.c`
+`examples ua_encoder.c, ua_transport_binary.c, ua_basictypes.c`
 * b) source files are located in the /src folder
 * c) source files can be further aggreagated on the file-system level
 ```
 	examples: /src/.
-                  UA_encoder.c
+                  ua_encoder.c
                   ...
-                 /misc/.
-                       UA_linkedList.c
-                       UA_indexedList.c 
-                 /net/.
-                       UA_tcp.c
+                 /src/util/.
+                       ua_indexedList.c
+                       ua_list.c 
+                 /examples/src/.
+                       networklayer.c
                   ...
 ```
 	NOTE: file-system organization *is not* reflected in the source code
