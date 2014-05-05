@@ -51,9 +51,15 @@ Git is a great repository for distributed teams and automates a lot of merging t
   
 3. *Commit often* - this is easy enough, use `project context menu->Team->Commit` or Ctrl-#. Commits stay local until you push, so nobody else will be effected but you can easily go back or compare with your previous changes. `project context menu->Team->Show in history` provides a great view on the project history. 
 
-4. *Stay in touch* - others are working as well. To make the integration of your work into the main thread much more easier it is highly recommended to regularly merge in the changes in the master branch. `project context menu->Team->Fetch from Upstream`is your friend.
+4. *Stay in touch* - others are working as well. To make the integration of your work into the main thread much more easier it is highly recommended to regularly merge in the changes in the master branch. `project context menu->Team->Merge` is your friend. Select `Remote Tracking/origin/master' in the dialog, the merge option `commit` and the fast forward options `only update` work quite well for me.
 
-4. *Do not break the build* - Once your contribution is ready, that is _make all_ or build compiles everything nicely and _make check_ does not fail any more, you might want to push your branch back into the remote repository on github. Because others might have been faster proceed as follows
+5. *Resolve conflicts* - sometimes merging in the work from others will result in conflicts.
+
+	a. resolve conflicts manually
+	b. once resolved and buildable, add the resolved file to index (this will clear the conflict)
+	c. commit & push your branch
+
+5. *Do not break the build* - Once your contribution is ready, that is _make all_ or build compiles everything nicely and _make check_ does not fail any more, you might want to push your branch back into the remote repository on github. Because others might have been faster proceed as follows
 
 	a. Fetch (`project context menu->Team->Fetch from Upstream`) before you push. 
 	b. Resolve any conflicts, commit, make check, fetch, make check
