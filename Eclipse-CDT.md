@@ -51,7 +51,7 @@ Git is a great repository for distributed teams and automates a lot of merging t
   
 3. *Commit often* - this is easy enough, use `project context menu->Team->Commit` or Ctrl-#. Commits stay local until you push, so nobody else will be effected but you can easily go back or compare with your previous changes. `project context menu->Team->Show in history` provides a great view on the project history. 
 
-4. *Stay in touch* - others are working as well. To make the integration of your work into the main thread much more easier it is highly recommended to regularly merge in the changes in the master branch. `project context menu->Team->Merge` is your friend. Select `Remote Tracking/origin/master' in the dialog, the merge option `commit` and the fast forward options `only update` work quite well for me.
+4. *Stay in touch* - others are working as well. To make the integration of your work into the main thread much more easier it is highly recommended to regularly merge in the changes in the master branch. `project context menu->Team->Merge` is your friend. Select `Remote Tracking/origin/master` in the dialog, the merge option `commit` and the fast forward options `only update` work quite well for me.
 
 5. *Resolve conflicts* - sometimes merging in the work from others will result in conflicts.
 
