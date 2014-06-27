@@ -4,8 +4,6 @@ This page should give you an info about the many supporting services for the pro
 The main source for the opcua library is hosted here on [Github](https://github.com/acplt/open62541).
 
 ## website open62541.org
-The domain [open62541.org](http://open62541.org) is registered from the chair of processcontrol of RWTH Aachen. 
-
 The webhosting is done via [Github Pages](https://pages.github.com/). It serves the tree [gh-pages](https://github.com/acplt/open62541/tree/gh-pages).
 
 ## Travis ci
