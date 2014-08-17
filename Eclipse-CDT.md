@@ -21,6 +21,7 @@ REMINDER: The dependencies that are also necessary, can be found here: https://g
 6. Perhaps change the _Local Directory_ but remember the location, you will need it in step 9 and to setup the makefiles. Proceed with `Next>`
 7. Select the radio button `Use the New Project wizard`, then `Finish`
 8. Select `C/C++ / Makefile Project with Existing Code`, then `Next>`
+(NOTE: probably outdated since we use cmake)
 9. Provide a Project Name, e.g. open62541 and enter the _Existing Code Location_ which was the _Local Directory_ in step 6. Select `GNU Autotools Toolchain`. Press `Finish`
 
 ### Setup the makefiles (outside Eclipse)
