@@ -6,3 +6,12 @@
    * http://wildlyinaccurate.com/a-hackers-guide-to-git
    * http://www.reviewboard.org/docs/codebase/dev/git/clean-commits/
    * http://blog.ericbmerritt.com/2011/09/21/commit-hygiene-and-git.html
+
+
+## Remove old doxygen versions
+```
+git checkout gh-pages
+git reset $(git commit-tgit push --forceree HEAD^{tree} -m "squashing gh-pages to reduce repository size")
+git checkout gh-pages
+git push --force
+```
