@@ -2,7 +2,7 @@ Welcome to the Open62541 wiki!
 
 ### Manual
 ![](http://imgs.xkcd.com/comics/manuals.png)
-* The automatically built Doxygen docs are available under http://open62541.org/doxygen/.
+* The automatically built Doxygen docs are available under http://open62541.org/doc.
 
 ### Want to contribute? Following articles may be useful
 * [Coding conventions](Coding conventions)
