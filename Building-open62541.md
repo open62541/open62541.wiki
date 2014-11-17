@@ -1,11 +1,27 @@
 ## Ubuntu
 
-#### Install build infrastructure
 ```bash
 sudo apt-get install git build-essential gcc cmake python python-lxml
+git clone https://github.com/acplt/open62541.git
+cd open62541
+mkdir build
+cmake .. # generate the build scripts
+make # creates executables in the build directory
+
+# enable additional features
+sudo apt-get install libexpat1-dev # for XML-encoding
+sudo apt-get install liburcu-dev # for multithreading
+sudo apt-get install check # for unit tests
+sudo apt-get install graphviz doxygen # for documentation generation
+
+# Optionally create an Eclipse project: cmake -G "Eclipse CDT4 - Unix Makefiles" .. 
+ccmake .. # to select features for compilation. Use "cmake-gui .." for more eye-candy
+make
+make test # unit tests
+make doc # generate documentation
 ```
 
-#####  Notes on older systems e.g. 12.04 LTS
+####  Notes on older systems e.g. Ubuntu 12.04 LTS
 * Manual install of check framework 0.9.10 (symptoms like "error: implicit declaration of function ‘ck_assert_ptr_eq’")
 ```bash
 wget http://security.ubuntu.com/ubuntu/pool/main/c/check/check_0.9.10-6ubuntu3_amd64.deb
@@ -23,27 +39,6 @@ sudo apt-get update; sudo apt-get install gcc-4.8
 sudo update-alternatives --remove-all gcc 
 sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-4.8 20
 sudo update-alternatives --config gcc
-```
-
-#### Build
-```bash
-git clone https://github.com/acplt/open62541.git
-cd open62541
-mkdir build
-cmake .. # generate the build scripts
-# Optionally create an Eclipse project: cmake -G "Eclipse CDT4 - Unix Makefiles" .. 
-make # creates executables in the build directory
-
-# enable additional features
-sudo apt-get install libexpat1-dev # for XML-encoding
-sudo apt-get install liburcu-dev # for multithreading
-sudo apt-get install check # for unit tests
-sudo apt-get install graphviz doxygen # for documentation generation
-
-ccmake .. # to select features for compilation. Use "cmake-gui .." for more eye-candy
-make
-make test # unit tests
-make doc # generate documentation
 ```
 
 ## Windows (Visual Studio)
