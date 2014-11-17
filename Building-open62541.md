@@ -15,7 +15,7 @@ sudo apt-get install check # for unit tests
 sudo apt-get install graphviz doxygen # for documentation generation
 
 # Optionally create an Eclipse project: cmake -G "Eclipse CDT4 - Unix Makefiles" .. 
-ccmake .. # to select features for compilation. Use "cmake-gui .." for more eye-candy
+ccmake .. # to select features. Use "cmake-gui .." for more eye-candy
 make
 make test # unit tests
 make doc # generate documentation
