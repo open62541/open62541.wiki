@@ -21,7 +21,7 @@ typedef struct UA_Variant {
 - storageType is used to declare who the owner of data is and to which lifecycle it belongs. Three different cases are possible:
  - UA_VARIANT_DATA  this is the simplest case. The data belongs to the variant, which means if the variant is deleted so does the data which is kept inside
  - UA_VARIANT_DATA_NODELETE should be used if the data is only borrowed and should not be deleted if the variant is deleted. It is used to avoid unnecessary copying of data. For example a server application is asked for a value of a specific node. Then the server will pack the value (e.g. Int32 value) into a variant and encode it. After the encoding is done and the packet sent back to the client the server deletes the structures that was used for the response, which also included the variant. In this case only the structure of the variant is deleted but not the actual value in the address space of the server.
- - UA_VARIANT_DATASOURCE In this case user defined functions are called to access the data. The signature of the functions are defined by UA_VariantDataSource structure. A use case could be to access a sensor only when the data is asked by some client
+ - UA_VARIANT_DATASOURCE In this case user-defined functions are called to access the data. The signature of the functions is defined by UA_VariantDataSource structure. A use-case could be to access a sensor only when the data is asked by some client
 - storage this union either keeps the pointer to the data or UA_VariantDataSource structure which keeps the access functions to the data
 
 ####Example - How to initialize a Variant
