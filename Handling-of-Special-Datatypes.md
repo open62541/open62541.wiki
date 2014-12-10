@@ -17,7 +17,7 @@ typedef struct UA_Variant {
 } UA_Variant;
 ```
 #### members
-- vt is a pointer to the vtable entry. It points onto the functions which handle the stored data i.e. encode/decode etc.
+- vt is a pointer to the vtable entry. It points onto the functions which handles the stored data i.e. encode/decode etc.
 - storageType is used to declare who the owner of data is and to which lifecycle it belongs. Three different cases are possible:
  - UA_VARIANT_DATA  this is the simplest case. The data belongs to the variant, which means if the variant is deleted so does the data which is kept inside
  - UA_VARIANT_DATA_NODELETE should be used if the data is only borrowed and should not be deleted if the variant is deleted. It is used to avoid unnecessary copying of data. For example a server application is asked for a value of a specific node. Then the server will pack the value (e.g. Int32 value) into a variant and encode it. After the encoding is done and the packet sent back to the client the server deletes the structures that was used for the response, which also included the variant. In this case only the structure of the variant is deleted but not the actual value in the address space of the server.
