@@ -5,7 +5,7 @@ sudo apt-get install git build-essential gcc cmake python python-lxml
 git clone https://github.com/acplt/open62541.git
 cd open62541
 mkdir build
-cmake -DEXAMPLESERVER=ON .. # generate the build scripts
+cmake -DBUILD_EXAMPLESERVER=ON .. # generate the build scripts
 make # creates executables in the build directory
 
 # enable additional features
