@@ -37,8 +37,8 @@ mkdir build
 cd build
 <path-to>\cmake.exe .. -G "Visual Studio 14 2015"
 # Or use cmake-gui for a graphical user-interface
-open "build\open62541.sln" in Visual Studio 2015 and build as usual
 ```
+Then open "build\open62541.sln" in Visual Studio 2015 and build as usual
 
 ## Windows (MinGW)
 * Execute the same steps as in the Visual Studio case. But instead of installing Visual Studio, get and install MinGW:
