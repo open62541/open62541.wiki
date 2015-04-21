@@ -46,14 +46,12 @@ sudo update-alternatives --config gcc
 
 ## Windows (Visual Studio)
 * Get and install Python 2.7.x and CMake: https://python.org/downloads, http://www.cmake.org/cmake/resources/software.html
-* Get and install Visual Studio 2013 (Express): http://www.microsoft.com/en-US/download/details.aspx?id=40787
+* Get and install Visual Studio 2015 Preview: https://www.visualstudio.com/downloads/visual-studio-2015-ctp-vs
 * Download the open62541 sources (using git or as a zipfile from github)
 * Add the folder with the python executable to the Windows PATH (System Settings)
-* Download https://bootstrap.pypa.io/get-pip.py
 * Open a command shell (cmd) and run
 ```Batchfile
-python <path-to>\get-pip.py
-python -m pip install lxml
+<path-to-python>\Scripts\pip.exe install lxml
 cd <path-to>\open62541
 mkdir build
 cd build
@@ -68,6 +66,7 @@ open "build\open62541.sln" in Visual Studio 2013 and build as usual
    * After install, add C:\MinGW\bin; to the PATH environment variable ([[tutorial](http://stackoverflow.com/a/5733462)]) (assumed `C:\MinGW` is the installation directory of MinGW)
 * The cmake command changes to
 ```Batchfile
+<path-to-python>\Scripts\pip.exe install lxml
 <path-to>\cmake.exe .. -G "MinGW Makefiles"
 ```
 * Then run (still in the build folder)
@@ -80,11 +79,7 @@ open "build\open62541.sln" in Visual Studio 2013 and build as usual
 * Download http://ftp.gnome.org/pub/gnome/binaries/win32/glib/2.28/glib_2.28.8-1_win32.zip and unzip bin/libglib-2.0-0.dll to <MinGW-path>/bin
 * Download http://ftp.gnome.org/pub/gnome/binaries/win32/dependencies/gettext-runtime_0.18.1.1-2_win32.zip and unzip bin/intl.dll to <MinGW-path>/bin
 
-#### Get expat
-* Start MinGW Installation Manager ```mingw-get.exe```
-* Choose all Packages, mark mingw32-expat and install
-
-#### Get the *check* unit testing framework
+#### Optional: Get the *check* unit testing framework
 * Download check from http://check.sourceforge.net/
 * Open MinGW\msys\1.0\msys.bat
 ```bash
