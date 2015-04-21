@@ -30,13 +30,13 @@ make doc # generate documentation
 * Download the open62541 sources (using git or as a zipfile from github)
 * Add the folder with the python executable to the Windows PATH (System Settings)
 * Open a command shell (cmd) and run
-```Batchfile
+```bash
 <path-to-python>\Scripts\pip.exe install lxml
 cd <path-to>\open62541
 mkdir build
 cd build
 <path-to>\cmake.exe .. -G "Visual Studio 14 2015"
-REM Or use cmake-gui for a graphical user-interface
+# Or use cmake-gui for a graphical user-interface
 open "build\open62541.sln" in Visual Studio 2015 and build as usual
 ```
 
@@ -46,11 +46,11 @@ open "build\open62541.sln" in Visual Studio 2015 and build as usual
    * Select following packages: mingw-developer-toolkit, mingw32-base, msys-base
    * After install, add C:\MinGW\bin; to the PATH environment variable ([[tutorial](http://stackoverflow.com/a/5733462)]) (assumed `C:\MinGW` is the installation directory of MinGW)
 * The cmake command changes to
-```Batchfile
+```bash
 <path-to-python>\Scripts\pip.exe install lxml
 <path-to>\cmake.exe .. -G "MinGW Makefiles"
-REM Or use cmake-gui for a graphical user-interface
-REM Then run (still in the build folder)
+# Or use cmake-gui for a graphical user-interface
+# Then run (still in the build folder)
 <path-to>\mingw32-make.exe
 ```
 
