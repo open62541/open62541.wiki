@@ -35,8 +35,9 @@ make doc # generate documentation
 cd <path-to>\open62541
 mkdir build
 cd build
-<path-to>\cmake.exe .. -G "Visual Studio 12 2013"
-open "build\open62541.sln" in Visual Studio 2013 and build as usual
+<path-to>\cmake.exe .. -G "Visual Studio 14 2015"
+# Or use cmake-gui for a graphical user-interface
+open "build\open62541.sln" in Visual Studio 2015 and build as usual
 ```
 
 ## Windows (MinGW)
@@ -48,9 +49,8 @@ open "build\open62541.sln" in Visual Studio 2013 and build as usual
 ```Batchfile
 <path-to-python>\Scripts\pip.exe install lxml
 <path-to>\cmake.exe .. -G "MinGW Makefiles"
-```
-* Then run (still in the build folder)
-```Batchfile
+# Or use cmake-gui for a graphical user-interface
+# Then run (still in the build folder)
 <path-to>\mingw32-make.exe
 ```
 
