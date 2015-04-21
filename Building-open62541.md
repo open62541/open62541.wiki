@@ -65,7 +65,7 @@ open "build\open62541.sln" in Visual Studio 2013 and build as usual
 * Execute the same steps as in the Visual Studio case. But instead of installing Visual Studio, get and install MinGW:
    * Get the latest MinGW installer: http://sourceforge.net/projects/mingw/files/latest/download?source=files
    * Select following packages: mingw-developer-toolkit, mingw32-base, msys-base
-   * After install, run MinGW\msys\1.0\postinstall\pi.bat
+   * After install, add C:\MinGW\bin; to the PATH environment variable ([[tutorial](http://stackoverflow.com/a/5733462)]) (assumed `C:\MinGW` is the installation directory of MinGW)
 * The cmake command changes to
 ```Batchfile
 <path-to>\cmake.exe .. -G "MinGW Makefiles"
