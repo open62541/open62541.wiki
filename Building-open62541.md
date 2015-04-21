@@ -24,26 +24,6 @@ make test # unit tests
 make doc # generate documentation
 ```
 
-####  Notes on older systems e.g. Ubuntu 12.04 LTS
-* Manual install of check framework 0.9.10 (symptoms like "error: implicit declaration of function ‘ck_assert_ptr_eq’")
-```bash
-wget http://security.ubuntu.com/ubuntu/pool/main/c/check/check_0.9.10-6ubuntu3_amd64.deb
-sudo dpkg -i check_0.9.10-6ubuntu3_amd64.deb
-```
-or for i386
-```bash
-wget http://security.ubuntu.com/ubuntu/pool/main/c/check/check_0.9.10-6ubuntu3_i386.deb
-sudo dpkg -i check_0.9.10-6ubuntu3_386.deb
-```
-* Manuall install of gcc-4.8 (symptoms like "error: initialization discards ‘const’ qualifier from pointer target type [-Werror]")
-```bash
-sudo add-apt-repository ppa:ubuntu-toolchain-r/test
-sudo apt-get update; sudo apt-get install gcc-4.8
-sudo update-alternatives --remove-all gcc 
-sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-4.8 20
-sudo update-alternatives --config gcc
-```
-
 ## Windows (Visual Studio)
 * Get and install Python 2.7.x and CMake: https://python.org/downloads, http://www.cmake.org/cmake/resources/software.html
 * Get and install Visual Studio 2015 Preview: https://www.visualstudio.com/downloads/visual-studio-2015-ctp-vs
