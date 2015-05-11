@@ -14,12 +14,6 @@
 ### Embeddable
 * Statically linked server needs ~85kB ROM
 
-### Bindings
-* C++
-* C#
-* Python
-* Lua
-
 ## Client
 * Basic read/write/browse support for anonymous servers
 
