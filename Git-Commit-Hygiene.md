@@ -11,7 +11,6 @@
 ## Remove old doxygen versions
 ```
 git checkout gh-pages
-git reset $(git commit-tgit push --forceree HEAD^{tree} -m "squashing gh-pages to reduce repository size")
-git checkout gh-pages
+git reset $(git commit-tree HEAD^{tree} -m "squashing gh-pages to reduce repository size")
 git push --force
 ```
