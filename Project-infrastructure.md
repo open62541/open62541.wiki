@@ -4,10 +4,10 @@ This page should give you an info about the many supporting services for the pro
 The main source for the opcua library is hosted here on [Github](https://github.com/acplt/open62541).
 
 ## website open62541.org
-The webhosting is done via [Github Pages](https://pages.github.com/). It serves the tree [gh-pages](https://github.com/acplt/open62541/tree/gh-pages).
+The webhosting is done via [Github Pages](https://pages.github.com/). It serves the repository [open62541-www](https://github.com/acplt/open62541-www).
 
 ## Travis ci
-We use the Continuous Integration Platform which builds every commit to check for problems and run tests we wrote. It is configured by [this config file](https://github.com/acplt/open62541/blob/master/.travis.yml). 
+We use the Continuous Integration Platform which builds every commit and pull requests to check for problems and run tests we wrote. It is configured by [this config file](https://github.com/acplt/open62541/blob/master/.travis.yml). 
 Travis are also generates [doxygen](http://open62541.org/doxygen/modules.html) source code documentation for us.
 
 ## Coverity scan
