@@ -1,13 +1,13 @@
-open62541 is a plain makefile based c-project that can be maintained perfectly from the command line. If you prefer to work with an IDE, then Eclipse/CDT is the perfect choice for coding and contributing to open62541. The following tutorial assumes that you are familiar with the basic concepts of Eclipse/CDT.
+open62541 is a cmake based c-project that can be maintained perfectly from the command line. If you prefer to work with an IDE, then Eclipse/CDT is the perfect choice for coding and contributing to open62541. The following tutorial assumes that you are familiar with the basic concepts of Eclipse/CDT.
 
 ##  plugin requirements
-Make sure that the following plugins are installed:
+Make sure that the following plugin is installed:
 * EGit - for staging, committing, pushing and pulling from github
-* autoconftool - to run the autoconf
+* If you have a running SVN setup it is possible to use SVN with github. But working with branches is not really easy.
 
-If you use Kepler, these plugins should already be part of your Eclipse/CDT-Environment.
+If you use Kepler, this plugin should already be part of your Eclipse/CDT-Environment.
 
-REMINDER: The dependencies that are also necessary, can be found here: https://github.com/acplt/open62541/blob/master/README.md
+You should get python, lxml, MinGW and cmake running as described on the wikipage [Building open62541](https://github.com/acplt/open62541/wiki/Building-open62541).
 
 ## Getting started
 ### Import project from github
@@ -20,20 +20,23 @@ REMINDER: The dependencies that are also necessary, can be found here: https://g
 5. Select the branch `master`, then `Next`
 6. Perhaps change the _Local Directory_ but remember the location, you will need it in step 9 and to setup the makefiles. Proceed with `Next>`
 7. Select the radio button `Use the New Project wizard`, then `Finish`
-8. Select `C/C++ / Makefile Project with Existing Code`, then `Next>` (NOTE: probably outdated since we use cmake)
-9. Provide a Project Name, e.g. open62541 and enter the _Existing Code Location_ which was the _Local Directory_ in step 6. Select `GNU Autotools Toolchain`. Press `Finish`
+8. Select `C/C++ / Makefile Project with Existing Code`, then `Next>`
+9. Provide a Project Name, e.g. open62541 and enter the _Existing Code Location_ which was the _Local Directory_ in step 6. Select `Makefile project` and `-- Other toolchain --`. Press `Finish`
 
 ### Setup the makefiles (outside Eclipse)
-Before inspecting files or building the project you should run the autotools. Open a terminal window and go to your local copy (see step 6 of previous activity)
-```bash
-$ ./autogen.sh
-$ ./configure --enable-debug=yes
-```
-You might want to repeat this everytime when you or others changed essential pieces of the autotool files, that is Makefile.am or configure.ac.
+Before inspecting files or building the project you should run cmake. You can put it as a `external Tool` in the Button Row of Eclipse. Add a new `Launch configuration` and give it a name. As a location add `C:\Program Files (x86)\CMake\bin\cmake-gui.exe`, Working directory is `${workspace_loc:/open62541}`. The Arguments could be `-H${workspace_loc:/open62541} -B${workspace_loc:/open62541}/build` which will put every generated stuff in the new build subdirectory. You should disable `Build before launch` at the `build` Tab.
+
+### Generating the makefiles
+Click the button `configure` in cmake-gui and select eclipse/mingw. After that click the button `generate`.
+
+You might want to repeat this everytime when you or others changed essential pieces of the cmake files, that is CMakeLists.txt.
+
+### Setup the project build
+If this is the first time to build you need to configure the build process. Open the Properties of the project and select `C/C++ Build`. Uncheck "use default build command" and change it to `mingw32-make`. The Build location should be the new directory `${workspace_loc:/open62541/build}`.
 
 ### Build the project
-1. Refresh the project by pressing F5 or selecting `Refresh` in the context menu of the project root in the Project Explorer
-2. Build the project by pressing Ctrl+B or selecting `Project->Build All`. You should see a dialog that tells you that the command "make all" has been invoked and see a lot of output in the Console view. 
+1. Refresh the project by pressing F5 or selecting `Refresh` in the context menu of the project root in the Project Explorer. 
+2. Build the project by pressing F7 or selecting `Project->Build Project`. You should see a dialog that tells you that the command "make all" has been invoked and see a lot of output in the Console view. 
 3. Refresh again (F5) and rebuild the C/C++ Index (`project context menu->Index->Rebuild`)
 
 ### Run the unit tests
@@ -116,4 +119,3 @@ In Eclipse this is quite simple:
 
 3. Afterwards you can simply update from upstream via the _Git Repository_ view.  Simply select `fetch` from the context-menu of `Remotes \ upstream` 
  ![](EclipseFetchUpstream.png)
-
