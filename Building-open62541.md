@@ -25,13 +25,15 @@ make doc # generate documentation
 ```
 
 ## Windows (Visual Studio)
-* Get and install Python 2.7.x and CMake: https://python.org/downloads, http://www.cmake.org/cmake/resources/software.html
+* Get and install Python 2.7.x (Python 3.x should work, too) and CMake: https://python.org/downloads, http://www.cmake.org/cmake/resources/software.html
 * Get and install Visual Studio 2015 Preview: https://www.visualstudio.com/downloads/visual-studio-2015-ctp-vs
 * Download the open62541 sources (using git or as a zipfile from github)
-* Add the folder with the python executable to the Windows PATH (System Settings)
-* Open a command shell (cmd) and run
+* Open a command shell (cmd) with Administrator rights and run
 ```bash
 <path-to-python>\Scripts\pip.exe install lxml
+```
+* Open a command shell (cmd) and run
+```bash
 cd <path-to>\open62541
 mkdir build
 cd build
@@ -45,15 +47,23 @@ Then open "build\open62541.sln" in Visual Studio 2015 and build as usual
    * Get the latest MinGW installer: http://sourceforge.net/projects/mingw/files/latest/download?source=files
    * Select following packages: mingw-developer-toolkit, mingw32-base, msys-base
    * After install, add C:\MinGW\bin; to the PATH environment variable ([[tutorial](http://stackoverflow.com/a/5733462)]) (assumed `C:\MinGW` is the installation directory of MinGW)
-* The cmake command changes to
+* Get and install Python 2.7.x (Python 3.x should work, too) and CMake: https://python.org/downloads, http://www.cmake.org/cmake/resources/software.html
+* Download the open62541 sources (using git or as a zipfile from github)
+* Open a command shell (cmd) with Administrator rights and run
 ```bash
 <path-to-python>\Scripts\pip.exe install lxml
+```
+* If this wants to compile with VisualStudio download the right whl from http://www.lfd.uci.edu/~gohlke/pythonlibs/#lxml and install with adminstrator rights
+```bash
+<path-to-python>\Scripts\pip install lxml-x.x.x-cpxx-none-winxx.whl
+```
+* The cmake command changes to
+```bash
 <path-to>\cmake.exe .. -G "MinGW Makefiles"
 # Or use cmake-gui for a graphical user-interface
 # Then run (still in the build folder)
 <path-to>\mingw32-make.exe
 ```
-
 #### Install pkg-config (for CMake)
 * Download http://win32builder.gnome.org/packages/3.6/pkg-config_0.28-1_win32.zip and unpack bin/pkg-config.exe to <MinGW-path>/bin
 * Download http://ftp.gnome.org/pub/gnome/binaries/win32/glib/2.28/glib_2.28.8-1_win32.zip and unzip bin/libglib-2.0-0.dll to <MinGW-path>/bin
