@@ -43,6 +43,7 @@ cd build
 Then open "build\open62541.sln" in Visual Studio 2015 and build as usual
 
 ## Windows (MinGW)
+* If you have installed MinGW not system wide but only with eclipse and a batch file, it is possible to integrate cmake into this Eclipse. Read more about this in the [Wikipage](https://github.com/acplt/open62541/wiki/Eclipse-CDT). You will only need python, lxml and cmake.
 * Execute the same steps as in the Visual Studio case. But instead of installing Visual Studio, get and install MinGW:
    * Get the latest MinGW installer: http://sourceforge.net/projects/mingw/files/latest/download?source=files
    * Select following packages: mingw-developer-toolkit, mingw32-base, msys-base
