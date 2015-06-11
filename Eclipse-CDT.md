@@ -7,7 +7,7 @@ Make sure that the following plugin is installed:
 
 If you use Kepler, this plugin should already be part of your Eclipse/CDT-Environment.
 
-You should get python, lxml, MinGW and cmake running as described on the wikipage [Building open62541](https://github.com/acplt/open62541/wiki/Building-open62541).
+You have to get python, lxml, MinGW and cmake running as described on the wikipage [Building open62541](https://github.com/acplt/open62541/wiki/Building-open62541).
 
 ## Getting started
 ### Import project from github
@@ -24,7 +24,7 @@ You should get python, lxml, MinGW and cmake running as described on the wikipag
 9. Provide a Project Name, e.g. open62541 and enter the _Existing Code Location_ which was the _Local Directory_ in step 6. Select `Makefile project` and `-- Other toolchain --`. Press `Finish`
 
 ### Setup the makefiles (outside Eclipse)
-Before inspecting files or building the project you should run cmake. You can put it as a `external Tool` in the Button Row of Eclipse. Add a new `Launch configuration` and give it a name. As a location add `C:\Program Files (x86)\CMake\bin\cmake-gui.exe`, Working directory is `${workspace_loc:/open62541}`. The Arguments could be `-H${workspace_loc:/open62541} -B${workspace_loc:/open62541}/build` which will put every generated stuff in the new build subdirectory. You should disable `Build before launch` at the `build` Tab.
+Before inspecting files or building the project you have to run cmake. You can put it as a `external Tool` in the Button Row of Eclipse. Add a new `Launch configuration` and give it a name. As a location add `C:\Program Files (x86)\CMake\bin\cmake-gui.exe`, Working directory is `${workspace_loc:/open62541}`. The Arguments could be `-H${workspace_loc:/open62541} -B${workspace_loc:/open62541}/build` which will put every generated stuff in the new build subdirectory. You should disable `Build before launch` at the `build` Tab.
 
 ### Generating the makefiles
 Click the button `configure` in cmake-gui and select eclipse/mingw. After that click the button `generate`.
