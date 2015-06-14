@@ -14,7 +14,7 @@ You have to get python, lxml, MinGW and cmake running as described on the wikipa
 1. Open import dialog via `File -> Import...`
 2. Select `Git / Projects from Git`, then `Next>`
 3. Select `Clone URI`, then `Next>` ( Do not press Finish here, you need to clone first)
-4. Enter *https://github.com/acplt/open62541.git* as _URI_ (_Host_ and _Repository Path_ will be auto-filled), your _User_ and your _Password_, then `Next>`
+4. Enter *https://github.com/acplt/open62541.git* as _URI_ (_Host_ and _Repository Path_ will be auto-filled), your _User_ and your _Password_ (in case you are allowed to write on the main repository), then `Next>`
 
 	![](ImportProjectFromGit.png)
 5. Select the branch `master`, then `Next`
