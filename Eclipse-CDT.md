@@ -1,4 +1,4 @@
-open62541 is a cmake based c-project that can be maintained perfectly from the command line. If you prefer to work with an IDE, then Eclipse/CDT is the perfect choice for coding and contributing to open62541. The following tutorial assumes that you are familiar with the basic concepts of Eclipse/CDT.
+open62541 is a cmake based c-project that can be maintained perfectly from the command line. If you prefer to work with an IDE, then [EclipseCDT](http://www.eclipse.org/cdt/) is the perfect choice for coding and contributing to open62541. The following tutorial assumes that you are familiar with the basic concepts of Eclipse/CDT.
 
 ##  plugin requirements
 Make sure that the following plugin is installed:
