@@ -14,7 +14,7 @@ You have to get python, lxml, MinGW and cmake running as described on the wikipa
 1. Open import dialog via `File -> Import...`
 2. Select `Git / Projects from Git`, then `Next>`
 3. Select `Clone URI`, then `Next>` ( Do not press Finish here, you need to clone first)
-4. Enter *https://github.com/acplt/open62541.git* as _URI_ (_Host_ and _Repository Path_ will be auto-filled), your _User_ and your _Password_ (in case you are allowed to write on the main repository), then `Next>`
+4. Enter *https://github.com/acplt/open62541.git* as _URI_ (_Host_ and _Repository Path_ will be auto-filled), your _User_ and your _Password_ (in case you are allowed to write to the main repository, consider the section "Working on a fork" otherwise), then `Next>`
 
 	![](ImportProjectFromGit.png)
 5. Select the branch `master`, then `Next`
@@ -70,7 +70,7 @@ Git is a great repository for distributed teams and automates a lot of merging t
 	d. Eventually push the branch (`project context menu->Team->Push Branch`)
 
 ### Working on a fork
-In case of large or risky work packages it makes perfect sense to work with a fork. To make the reintegration of your fork as smooth as possible you might want to continuously merge in the developments in the main repository.
+In case you do not have a direct write access to the main repository, it makes perfect sense to work with a fork. To make the reintegration of your fork as smooth as possible you might want to continuously merge in the developments in the main repository.
  
 #### command line
 First let's have a view on managing this via the command line:
@@ -105,7 +105,7 @@ First let's have a view on managing this via the command line:
 6. pull request
 	this will be done online in your fork, in our example uleon/62541. There is a green compare & review button. 
 
-#### Eclipse eGit-Plugin
+#### Eclipse EGit-Plugin
 
 In Eclipse this is quite simple: 
 
