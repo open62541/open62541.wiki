@@ -5,10 +5,10 @@ Welcome to the Open62541 wiki!
 * The automatically built Doxygen docs are available under http://open62541.org/doc.
 
 ### Want to contribute? Following articles may be useful
+* [Building open62541](Building open62541)
+* using the IDE [Eclipse CDT](Eclipse CDT)
 * [Coding conventions](Coding conventions)
-* [Eclipse CDT](Eclipse CDT)
-* [Precompiler switches](Precompiler switches)
 * [Unit tests](Unit tests)
 * [Git-Commit-Hygiene](Git-Commit-Hygiene)
-* [Current Agenda] (https://docs.google.com/document/d/1-CRg92xL-SawPccv2NPu-jn2gfKT9CxvZszTFn1JO3Y/edit?usp=sharing)
+* [Agenda] (https://docs.google.com/document/d/1-CRg92xL-SawPccv2NPu-jn2gfKT9CxvZszTFn1JO3Y/edit?usp=sharing), sadly not up to date.
 * [Project infrastructure](Project infrastructure)
