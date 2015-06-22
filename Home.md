@@ -1,4 +1,4 @@
-Welcome to the Open62541 wiki!
+Welcome to the open62541 wiki!
 
 ### Manual
 ![](http://imgs.xkcd.com/comics/manuals.png)
