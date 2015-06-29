@@ -1,5 +1,8 @@
-## Ubuntu
+To build the library you need [CMake](http://www.cmake.org/), [Python](https://www.python.org/) and [Python lxml](http://lxml.de/). Open the project with CMake to choose what to build. CMake allows multiple targets and configurations for the library, see the [Configuration options](https://github.com/acplt/open62541/wiki/Configuration-options) Page for a detailed list.
 
+Below is a list of some Operating Systems and Compilers with a guide how to easy setup CMake, python and other stuff.
+
+## Ubuntu
 ```bash
 sudo apt-get install git build-essential gcc cmake python python-lxml
 git clone https://github.com/acplt/open62541.git
