@@ -64,6 +64,7 @@ Then open "build\open62541.sln" in Visual Studio 2015 and build as usual
 * Then run the changed cmake command in the build folder 
 ```bash
 cmake -DBUILD_EXAMPLESERVER=ON
+# To build the executable of an exampleserver
 <path-to>\cmake.exe .. -G "MinGW Makefiles"
 # Or use cmake-gui for a graphical user-interface
 # Then run (still in the build folder)
