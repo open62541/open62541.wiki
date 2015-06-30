@@ -61,7 +61,7 @@ Then open "build\open62541.sln" in Visual Studio 2015 and build as usual
 ```bash
 <path-to-python>\Scripts\pip install lxml-x.x.x-cpxx-none-winxx.whl
 ```
-* The cmake command changes to
+* Then run the changed cmake command in the build folder 
 ```bash
 <path-to>\cmake.exe .. -G "MinGW Makefiles"
 # Or use cmake-gui for a graphical user-interface
