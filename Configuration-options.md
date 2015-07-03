@@ -53,4 +53,4 @@ Options that are not inherited from the CMake configuration are usually defined 
 | ------------- | ----------- |
 | UA_MIXED_ENDIAN | Mixed-endian platform (e.g., ARM7TDMI) |
 | UA_NON_LITTLEENDIAN_ARCHITECTURE | Big-endian platform |
-| UA_ALIGNED_MEMORY_ACCESS | Platform with aligned memory access only |
+| UA_ALIGNED_MEMORY_ACCESS | Platform with aligned memory access only (some ARM processors, e.g. Cortex M3/M4 ARM7TDMI etc.) |
