@@ -2,6 +2,12 @@ To build the library you need [CMake](http://www.cmake.org/), [Python](https://w
 
 Below is a list of some Operating Systems and Compilers with a guide how to easy setup CMake, python and other stuff.
 
+## Debian
+
+```bash
+sudo apt-get install pkg-config
+```
+Follow Ununtu's instructions
 ## Ubuntu
 ```bash
 sudo apt-get install git build-essential gcc cmake python python-lxml
