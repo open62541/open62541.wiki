@@ -7,7 +7,7 @@ Below is a list of some Operating Systems and Compilers with a guide how to easy
 ```bash
 sudo apt-get install pkg-config
 ```
-Follow Ununtu's instructions
+Follow Ubuntu's instructions
 ## Ubuntu
 ```bash
 sudo apt-get install git build-essential gcc cmake python python-lxml
