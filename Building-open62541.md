@@ -2,6 +2,7 @@ To build the library you need [CMake](http://www.cmake.org/), [Python](https://w
 
 Below is a list of some Operating Systems and Compilers with a guide how to easy setup CMake, python and other stuff.
 
+# Linux
 ## Debian
 
 ```bash
@@ -33,6 +34,7 @@ make test # unit tests
 make doc # generate documentation
 ```
 
+# Windows
 ## Windows (Visual Studio)
 * Get and install Python 2.7.x (Python 3.x should work, too) and CMake: https://python.org/downloads, http://www.cmake.org/cmake/resources/software.html
 * Get and install Visual Studio 2015 Preview: https://www.visualstudio.com/downloads/visual-studio-2015-ctp-vs
@@ -92,3 +94,20 @@ mount c:/<MinGW-path> /mingw
 make
 make install
 ```
+
+# OSX
+## OSX Yosemite with Xcode and [Homebrew](http://brew.sh/) installed, the following additional packages are required to get everything up and running
+```
+brew install cmake
+brew install check
+brew install libxml2
+brew install userspace-rcu
+brew install graphviz
+brew install doxygen
+brew install swig
+
+pip install lxml
+pip install sphinx
+```
+
+Follow Ubuntu instructions
