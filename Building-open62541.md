@@ -95,8 +95,11 @@ make
 make install
 ```
 
-# OSX
-## OSX Yosemite with Xcode and [Homebrew](http://brew.sh/) installed, the following additional packages are required to get everything up and running
+# OS X
+* Install [Xcode](https://itunes.apple.com/us/app/xcode/id497799835?ls=1&mt=12)
+* Install [Homebrew](http://brew.sh/)
+* Install the following additional packages to get everything up and running
+
 ```
 brew install cmake
 brew install check
@@ -110,4 +113,4 @@ pip install lxml
 pip install sphinx
 ```
 
-Follow Ubuntu instructions
+Follow Ubuntu instructions without the `apt-get` commands as these are taken care of by the above packages.
