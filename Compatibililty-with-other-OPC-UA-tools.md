@@ -12,7 +12,7 @@ All data is valid for 0.2 branch
 | CTT  | yes  | not tested  | 
 
 ## open62541-client connecting to server
-| Client  | Read, Write, Browse | Subscriptions | Notes
+| Server  | Read, Write, Browse | Subscriptions | Notes
 | ------------- | ------------- | ------------- |--------- |
 | UaDemoServer  | yes  | not tested | 
 | Siemens NET  | yes  | not tested | 
