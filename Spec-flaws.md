@@ -6,3 +6,4 @@ Here the flaws or underspecifications of IEC 62541 and our design decisions are 
 
 # Unclear
 * Why does BrowseName contain a namespace index if it is included in NodeId anyways? 4 bytes seem to be duplicated.
+* May policyId be empty in ActivateSession request?
