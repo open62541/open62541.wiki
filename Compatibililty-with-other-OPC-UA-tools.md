@@ -10,6 +10,7 @@ All data is valid for 0.2 branch
 | Softing OPC UA Client  | yes  | no ([issue filed](https://github.com/acplt/open62541/issues/370)) |
 | Ignition Automation SCADA Client  | yes  | yes  | Enable subscriptions in server config
 | CTT  | yes  | not tested  | 
+|freeopcua|yes|not tested
 
 ## open62541-client connecting to server
 | Server  | Read, Write, Browse | Subscriptions | Notes
