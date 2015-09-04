@@ -11,6 +11,7 @@ All data is valid for 0.2 branch
 | Ignition Automation SCADA Client  | yes  | yes  | Enable subscriptions in server config
 | CTT  | yes  | not tested  | 
 |freeopcua|yes|not tested
+|CAS OPC UA Viewer|yes|not tested
 
 ## open62541-client connecting to server
 | Server  | Read, Write, Browse | Subscriptions | Notes
