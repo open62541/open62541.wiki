@@ -12,8 +12,9 @@ By default only the shared object `libopen62541.so` or the library `open62541.dl
 | ------------- | ----------- |
 | BUILD_DOCUMENTATION  | Generate documentation with doxygen  |
 | BUILD_EXAMPLECLIENT  | Compile example clients from [client.c] (https://github.com/acplt/open62541/blob/master/examples/client.c). There are a static and a dynamic binary `client` and `client_static`, respectively  |
-|BUILD_EXAMPLESERVER  | Compile example server from [server.c](https://github.com/acplt/open62541/blob/master/examples/server.c) and [server_simple.c](https://github.com/acplt/open62541/blob/master/examples/server_simple.c). There are a static and a dynamic binary `server` and `server_static`, respectively|
+|BUILD_EXAMPLESERVER  | Compile example server from [server.c](https://github.com/acplt/open62541/blob/master/examples/server.c) There are a static and a dynamic binary `server` and `server_static`, respectively|
 |BUILD_UNIT_TESTS  | Compile unit tests with Check framework. The tests can be executed with `make test` |
+|BUILD_EXAMPLES    | Compile specific examples from https://github.com/acplt/open62541/blob/master/examples/ |
 
 ##ENABLE_* group
 This group summarizes different features that are mostly related to OPC UA profiles and facets.
