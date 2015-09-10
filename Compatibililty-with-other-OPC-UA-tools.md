@@ -12,7 +12,7 @@ All data is valid for 0.2 branch
 | CTT  | yes  | not tested  | 
 |freeopcua|yes|not tested
 |CAS OPC UA Viewer|yes|not tested
-|KEPServerEx|yes|yes | Tested by a user
+|KEPServerEx|yes|yes | Based on a user-report
 
 ## open62541-client connecting to server
 | Server  | Read, Write, Browse | Subscriptions | Notes
