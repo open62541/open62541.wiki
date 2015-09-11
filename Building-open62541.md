@@ -43,6 +43,10 @@ make doc # generate documentation
 ```bash
 <path-to-python>\Scripts\pip.exe install lxml
 ```
+or
+```bash
+<path-to-python>\python -m pip install lxml
+````
 * Open a command shell (cmd) and run
 ```bash
 cd <path-to>\open62541
