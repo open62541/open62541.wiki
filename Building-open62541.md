@@ -47,6 +47,11 @@ or
 ```bash
 <path-to-python>\python -m pip install lxml
 ````
+
+or download it from PyPI (Python Package Index) and install manually:
+
+https://pypi.python.org/packages/3.2/l/lxml/lxml-3.3.5.win32-py3.2.exe#md5=65f2643dc8de8e7c8e2c4c37bb585fc7
+
 * Open a command shell (cmd) and run
 ```bash
 cd <path-to>\open62541
