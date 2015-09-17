@@ -36,7 +36,8 @@ make doc # generate documentation
 
 # Windows
 ## Windows (Visual Studio)
-* Get and install Python 2.7.x (Python 3.x should work, too) and CMake: https://python.org/downloads, http://www.cmake.org/cmake/resources/software.html
+* Get and install Python 2.7.x or Python 3.2 (note that python 3.x version except python 3.2 have problems with python lxml extension): https://python.org/downloads
+* Get and install CMake: http://www.cmake.org/cmake/resources/software.html
 * Get and install Visual Studio 2015 Preview: https://www.visualstudio.com/downloads/visual-studio-2015-ctp-vs
 * Download the open62541 sources (using git or as a zipfile from github)
 * Open a command shell (cmd) with Administrator rights and run
