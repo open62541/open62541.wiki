@@ -1,3 +1,12 @@
+# Planned 0.2
+## Server
+* Methods
+* Subscriptions
+
+## Client
+* Methods
+* Subscriptions
+
 # Release 0.1
 ## Server
 ### Services
@@ -17,7 +26,6 @@
 ## Client
 * Basic read/write/browse support for anonymous servers
 
-# post-0.1
-* Subscriptions
+# post-0.2
 * Chunking
 * Security
