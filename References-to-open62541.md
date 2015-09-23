@@ -1,6 +1,5 @@
 # Own Papers
-*
-Florian Palm, Sten Grüner, Julius Pfrommer, Markus Graube, Leon Urbas - **open62541 – der offene OPC UA Stack**. In: KommA 2014 [[pdf](http://akme-a2.iosb.fraunhofer.de/EatThisGoogleScholar/d/2014_open62541%20-%20der%20offene%20OPC%20UA%20Stack.pdf)]
+* Florian Palm, Sten Grüner, Julius Pfrommer, Markus Graube, Leon Urbas - **open62541 – der offene OPC UA Stack**. In: KommA 2014 [[pdf](http://akme-a2.iosb.fraunhofer.de/EatThisGoogleScholar/d/2014_open62541%20-%20der%20offene%20OPC%20UA%20Stack.pdf)]
 
 # Products
 * Steinhoff Automation - [OPC UA Client Function Block Library](http://www.steinhoff.de/?OPC_UA_Client) 
