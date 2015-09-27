@@ -20,3 +20,4 @@ All data is valid for 0.2 branch
 | UaDemoServer  | yes  | not tested | 
 | Siemens NET  | yes  | not tested | 
 | opcfoundation demo server  | yes  | not tested | 
+|MatrikonOPC UA Wrapper for COM Servers | yes | not tested |
