@@ -1,1 +1,1 @@
-The build instructions have moved to /doc/building.rst.
+The build instructions have moved to /doc/building.rst and is available online http://open62541.org/doc/sphinx/building.html.
