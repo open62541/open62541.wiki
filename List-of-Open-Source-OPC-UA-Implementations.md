@@ -12,6 +12,4 @@ We try to collaborate with them to exchange experiences and ideas.
 | opc-ua-stack           | Java       | Apache                                                                                   | Client and Server | https://github.com/digitalpetri/opc-ua-stack                                                                                                            
 | opc-ua-sdk           | Java       | AGPLv3                                                                                   | Client and Server | https://github.com/digitalpetri/opc-ua-sdk  
 | opcua4j                | Java       | Creative Commons 3.0 BY-SA, depends on redistributable jar-files from the OPC Foundation | Server               | https://code.google.com/p/opcua4j/                                                                                                               
-|
-| uaf             | C++/Python | GNU Lesser General Public License   
-| Client   | https://github.com/uaf/uaf 
+| uaf            | C++/Python       | GNU Lesser General Public License                                                                                   | Client | https://github.com/uaf/uaf 
