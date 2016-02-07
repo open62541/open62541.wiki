@@ -2,7 +2,7 @@ Welcome to the open62541 wiki!
 
 ### Manual
 ![](http://imgs.xkcd.com/comics/manuals.png)
-* The automatically built documentation is available for [0.1](http://open62541.org/doc/0.1/) and [current](http://open62541.org/doc/0.1/building.html).
+* The automatically built documentation is available for [0.1](http://open62541.org/doc/0.1/) and [current](http://open62541.org/doc/current/).
 
 ### Want to contribute? Following articles may be useful
 * [Building open62541](Building open62541)
