@@ -8,7 +8,7 @@
 
 # Press
 * DIN/DKE - **German Standardization Reoadmap Industry 4.0 - Version 2**, 27.01.2016 [[pdf](https://www.dke.de/de/std/Documents/RM_Industrie%2040_V2_EN.pdf)]
-* DIN/DEK - **Die deutsche Normungs-Roadmap Industrie 4.0 - Version 2**, 27.01.2016 [[pdf](https://www.dke.de/de/std/documents/nr_industrie%204.0_v2_de.pdf)]
+* DIN/DKE - **Die deutsche Normungs-Roadmap Industrie 4.0 - Version 2**, 27.01.2016 [[pdf](https://www.dke.de/de/std/documents/nr_industrie%204.0_v2_de.pdf)]
 * D. Fuhr - **Fingerzeig**. In: IX 8/2015, p. 44-51 [[link](http://www.heise.de/ix/inhalt/2015/8/44/)]
 * Dr. Dirk Schulz, Roland Braun, Dr. Johannes Schmitt – **OPC UA in practical applications**. In: _ATP Edition 2015-09, p26-35, Vulkan Verlag, ISSN 2190‑4111_
 * Automazione Oggi 382 p. 96 - **Open source non è solo Linux** [[pdf](http://automazione-plus.it/wp-content/uploads/sites/3/2015/06/AO_382_96.pdf)]
