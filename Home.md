@@ -12,3 +12,4 @@ Welcome to the open62541 wiki!
 * [Git-Commit-Hygiene](Git-Commit-Hygiene)
 * [Agenda] (https://docs.google.com/document/d/1-CRg92xL-SawPccv2NPu-jn2gfKT9CxvZszTFn1JO3Y/edit?usp=sharing), sadly not up to date.
 * [Project infrastructure](Project infrastructure)
+* [How to squash commits for pull requests](https://robots.thoughtbot.com/git-interactive-rebase-squash-amend-rewriting-history)
