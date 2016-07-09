@@ -1,1 +1,0 @@
-The build instructions have moved to /doc/building.rst and is available online [here](http://open62541.org/doc/current/building.html).
