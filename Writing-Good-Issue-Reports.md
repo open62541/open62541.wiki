@@ -5,7 +5,7 @@ We have limited time, so please **help us help you**.
 We classify issue reports from users on four levels of provided detail.
 The higher your level, the more priority we assign to your case.
 
-## Level 0: "Help!!11 <Feature> doesn't work" and no details given
+## Level 0: "Help!!11 \<Feature\> doesn't work" and no details given
 An issue with little or no background information is unlikely to be resolved.
 If you don't have the time to write a detailed issue report, then why should we invest our time to figure out your problems?
 
