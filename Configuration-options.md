@@ -1,1 +1,0 @@
-The build options are now described in /doc/building.rst.
