@@ -5,8 +5,8 @@ All data is valid for 0.2 branch
 | Client  | Read, Write, Browse | Subscriptions | Notes
 | ------------- | ------------- | ------------- |--------- |
 | UaExpert  | yes  | yes
-| Siemens OPC Scout V10  | yes  | no (not investigated)   |
-| Softing OPC UA Client  | yes  | no ([issue filed](https://github.com/acplt/open62541/issues/370)) |
+| Siemens OPC Scout V10  | yes  | not tested   |
+| Softing OPC UA Client  | yes  | yes |
 | Ignition Automation SCADA Client  | yes  | yes  | Enable subscriptions in server config
 | CTT  | yes  | not tested  |
 |freeopcua|yes|not tested
