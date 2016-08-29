@@ -15,4 +15,4 @@ We try to collaborate with them to exchange experiences and ideas.
 | opc-ua-sdk           | Java       | Client: Apache<br>Server: AGPLv3                                                                                   | Client and Server | https://github.com/digitalpetri/ua-client-sdk and https://github.com/digitalpetri/ua-server-sdk
 | opcua4j                | Java       | Creative Commons 3.0 BY-SA, depends on redistributable jar-files from the OPC Foundation | Server               | https://code.google.com/p/opcua4j/                                                                                                               
 | uaf            | C++/Python       | GNU Lesser General Public License                                                                                   | Client | https://github.com/uaf/uaf 
-| workstation-uaclient | C# | MIT | Client | https://github.com/convertersystems/workstation-uaclient 
+| opc-ua-client | C# | MIT | Client | https://github.com/convertersystems/opc-ua-client 
