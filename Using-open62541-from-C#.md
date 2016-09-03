@@ -1,16 +1,21 @@
-The following text and code was originally provided by @davy7125 in this issue: https://github.com/open62541/open62541/issues/234
+To use open62541 from C#, there are the following options:
+
+1. Compile open62541 to a DLL and use the DLLImport mechanism. http://www.codeguru.com/csharp/csharp/cs_data/article.php/c4217/Calling-Unmanaged-Code-Part-1--simple-DLLImport.htm
+2. Build a C++ wrapper library with the Microsoft CLI (common language infrastructure) extensions. The library is written in C++ and can hence use open62541. Towards C#, the library exports managed data structures with garbage collection and so on. This is explained in detail further below.
+3. Build a open62541 wrapper with C# interop via IPC (inter process communication). For example via sockets. This was suggested by @ichrispa here: https://github.com/open62541/open62541/issues/783
 
 ***
 
-Thank you for your work. I used the .h and .c provided and everything is fine.
-Here are the steps to use open62541 with a C# .NET project
+# Wrap open62541 in a C++/CLI library that can be used from C#
 
-# Building open62541 with visual studio
+The following text and code was originally provided by @davy7125 in this issue: https://github.com/open62541/open62541/issues/234
+
+## Building open62541 with visual studio
 
 First, I compiled open62541.h and open62541.cpp using Visual C++ 2013, which is compatible with C99. The project I created is a C++ project, excluding the Common Language Runtime Support (no managed code). I linked the project against winsock, which is w2_32.lib on Windows 7.
 When the build is done, open62541.dll and open62541.lib are created.
 
-# Creating a C++ / CLI project
+## Creating a C++ / CLI project
 
 Then I created a C++/CLI dll project. I added the .h you provided and linked against open62541.lib previously built. open62541.dll is in the project directory.
 
@@ -24,7 +29,7 @@ I manually added the two files "stdint.h" and "stdbool.h" in the project.
 I then created classes to interface with the library. Please note that it's in an early stage of the development and that only basic features are provided. I'm using log4net as logger. All the code has not been tested (retrieving a string or using Guid for instance).
 
 
-## LibOpen62541.h
+### LibOpen62541.h
 
 ```C++
 #pragma once
@@ -84,7 +89,7 @@ private:
 };
 ```
 
-## LibOpen62541.cpp
+### LibOpen62541.cpp
 
 ```C++
 #include "LibOpen62541.h"
@@ -280,7 +285,7 @@ UA_Guid LibOpen62541::ConvertToGuid(UAGuid^ managedGuid)
 }
 ```
 
-## ILogger.h
+### ILogger.h
 
 ```C++
 #pragma once
@@ -298,7 +303,7 @@ public:
 };
 ```
 
-## UAGuid.h
+### UAGuid.h
 
 ```C++
 #pragma once
@@ -327,7 +332,7 @@ public:
 };
 ```
 
-# Using the library in a C# project
+## Using the library in a C# project
 
 To use this library in a C# project:
 * create a class inheriting from ILogger,
@@ -339,7 +344,7 @@ If the server provided as an example is used, `Get<Int32>(1, "the.answer")` shou
 
 The dll "open62541.dll" has to be in the project directory, or found via the path.
 
-# More information
+## More information
 Implicit linking on Windows requires a .lib file along with the .dll file (contrary to linux which only needs a .so file). This is explained [here](https://msdn.microsoft.com/en-us/library/253b8k2c.aspx).
 
 I didn't try explicit linking with libopen62541.dll since it's a longer method and also because I had a memory violation error in a C# project using it.
