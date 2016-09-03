@@ -1,4 +1,4 @@
-The following text and doe was provided by @davy7125 in this issue: https://github.com/open62541/open62541/issues/234
+The following text and code was provided by @davy7125 in this issue: https://github.com/open62541/open62541/issues/234
 
 ***
 
