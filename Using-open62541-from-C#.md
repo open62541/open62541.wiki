@@ -1,10 +1,9 @@
-The following text and code was provided by @davy7125 in this issue: https://github.com/open62541/open62541/issues/234
+The following text and code was originally provided by @davy7125 in this issue: https://github.com/open62541/open62541/issues/234
 
 ***
 
 Thank you for your work. I used the .h and .c provided and everything is fine.
-
-Here are the steps to use open62541 with a C# .NET project (I may open a new thread in the forum, or I let you copy / paste these information somewhere else).
+Here are the steps to use open62541 with a C# .NET project
 
 # Building open62541 with visual studio
 
