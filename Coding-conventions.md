@@ -1,6 +1,5 @@
-###  0 General:
+###  General
 * a) Symbolic names are preferred over coded values. Using of coded value without a comment is evil and should be refactored immediately.
-
 `example: SUCCESS instead of 0x42` 
 * b) Using of tabs is prefer to use of spaces, since tab width is adjustable
 * c) Reusing of methods instead of writing down formulas is preferred
@@ -37,7 +36,7 @@ Pseudo-Pagages' name should be using plural to focus on the consolidation aspect
 ### 2 Source file organization:
 * a) every file starts with a prefix ua_ followed by the package name
  
-`examples ua_encoder.c, ua_transport_binary.c, ua_basictypes.c`
+`examples: ua_encoder.c, ua_transport_binary.c, ua_basictypes.c`
 * b) source files are located in the /src folder
 * c) source files can be further aggreagated on the file-system level, e.g.
 ```
@@ -52,7 +51,7 @@ Pseudo-Pagages' name should be using plural to focus on the consolidation aspect
 
 ### 3 Header files
 * a) Header files are stored in the /include folder and have the same name as .c files
-* b) /include folder is a flattend /src folder e.g. it does not contain subdirectories
+* b) /include folder is a flattened /src folder e.g. it does not contain subdirectories
 
 ### 4 Methods and instances
 * a) methods and instances are prefixed with UA_packageName
