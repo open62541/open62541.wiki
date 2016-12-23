@@ -4,7 +4,7 @@ Welcome to the open62541 wiki!
 If you are just looking for the documentation, see [here](http://open62541.org/doc/current/).
 
 ### Want to contribute? Following articles may be useful
-* [Collective Code Construction Contract ]
+* [Collective Code Construction Contract](Collective Code Construction Contract)
 * [Coding conventions](Coding conventions)
 * [Unit tests](Unit tests)
 * [Git-Commit-Hygiene](Git-Commit-Hygiene)
