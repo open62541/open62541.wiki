@@ -3,6 +3,9 @@ Welcome to the open62541 wiki!
 ### Dcoumentation
 If you are just looking for the documentation, see [here](http://open62541.org/doc/current/).
 
+### Found an issue?
+* [Writing Good Issue Reports](Writing Good Issue Reports)
+
 ### Want to contribute? Following articles may be useful
 * [Collective Code Construction Contract](Collective Code Construction Contract)
 * [Coding conventions](Coding conventions)
