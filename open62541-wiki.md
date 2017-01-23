@@ -1,7 +1,6 @@
-Welcome to the open62541 wiki!
-
 ### Dcoumentation
-If you are just looking for the documentation, see [here](http://open62541.org/doc/current/).
+- [0.2 HTML](http://open62541.org/doc/current/)
+- [0.2 PDF](http://open62541.org/doc/open62541-current.pdf)
 
 ### Found an issue?
 * [Writing Good Issue Reports](Writing Good Issue Reports)
