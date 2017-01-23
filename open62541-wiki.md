@@ -1,4 +1,4 @@
-### Dcoumentation
+### Documentation
 - [0.2 HTML](http://open62541.org/doc/current/)
 - [0.2 PDF](http://open62541.org/doc/open62541-current.pdf)
 
