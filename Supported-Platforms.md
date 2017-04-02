@@ -1,6 +1,6 @@
 open62541 is platform independent. The main library does not depend on any C libraries (also POSIX standard libraries). The platform-specific functionality is provided by exchangeable plugins. This enables embedded targets to use their own TCP implementation, and so on.
 
-All CPU architectures are supported out-of-the-box. A warning is generated when the endianness could not be detected and a slow fallback for encoding of integers is used.
+All CPU architectures are supported out-of-the-box. A warning is generated when the endianness could not be detected at compile-time and a slow fallback for encoding of integers is used.
 
 So far, no platform is known where a serious porting effort failed.
 The following is a list of platforms where a successful port has been made known.
