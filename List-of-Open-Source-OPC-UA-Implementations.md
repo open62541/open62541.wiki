@@ -15,3 +15,4 @@ We try to collaborate with them to exchange experiences and ideas.
 | opcua4j                | Java       | Creative Commons 3.0 BY-SA, depends on redistributable jar-files from the OPC Foundation | Server               | https://code.google.com/p/opcua4j/                                                                                                               
 | uaf            | C++/Python       | GNU Lesser General Public License                                                                                   | Client | https://github.com/uaf/uaf 
 | opc-ua-client | C# | MIT | Client | https://github.com/convertersystems/opc-ua-client 
+| UACL | C# | LGPL | Client/Server | https://gitlab.com/falko.wiese/uacl_cs 
