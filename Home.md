@@ -15,4 +15,4 @@
 * [Unit tests](Unit_tests)
 * [Git-Commit-Hygiene](Git-Commit-Hygiene)
   * [How to squash commits for pull requests](https://robots.thoughtbot.com/git-interactive-rebase-squash-amend-rewriting-history)
-* [Project infrastructure](Project_infrastructure)
+* [Project infrastructure](Project-infrastructure)
