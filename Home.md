@@ -7,7 +7,7 @@
 - [OpenMOS Project Deliverable: Assessment of Current Service Bus Technologies](https://www.openmos.eu/documents/11/D3.2_-_Assessment_of_Current_Service_Bus_Technologies.pdf)
 
 ### Found an issue?
-* [Writing Good Issue Reports](Writing Good Issue Reports)
+* [Writing Good Issue Reports](Writing-Good-Issue-Reports)
 
 ### Want to contribute? Following articles may be useful
 * [Collective Code Construction Contract](Collective Code Construction Contract)
