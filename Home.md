@@ -10,8 +10,8 @@
 * [Writing Good Issue Reports](Writing-Good-Issue-Reports)
 
 ### Want to contribute? Following articles may be useful
-* [Collective Code Construction Contract](Collective_Code_Construction_Contract)
-* [Coding conventions](Coding_conventions)
+* [Collective Code Construction Contract](Collective-Code-Construction-Contract)
+* [Coding conventions](Coding-conventions)
 * [Unit tests](Unit-tests)
 * [Git-Commit-Hygiene](Git-Commit-Hygiene)
   * [How to squash commits for pull requests](https://robots.thoughtbot.com/git-interactive-rebase-squash-amend-rewriting-history)
