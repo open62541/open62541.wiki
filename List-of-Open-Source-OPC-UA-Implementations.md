@@ -13,7 +13,7 @@ We try to collaborate with them to exchange experiences and ideas.
 | ASNeG | C++        | Apache | Server and Client              | [Git Repository](https://81.169.197.52:8443/tree/OpcUaStack.git/master/src) |
 | Eclipse Milo           | Java       | Eclipse Public License | Stack / Client / Server | https://github.com/eclipse/milo  
 | opcua4j                | Java       | Creative Commons 3.0 BY-SA, depends on redistributable jar-files from the OPC Foundation | Server               | https://code.google.com/p/opcua4j/                                                                                                               
-| uaf            | C++/Python       | GNU Lesser General Public License                                                                                   | Client | https://github.com/uaf/uaf 
+| uaf            | C++/Python       | GNU Lesser General Public License                                                                                   | Client (wrapper over proprietary sdk)  | https://github.com/uaf/uaf 
 | opc-ua-client | C# | MIT | Client | https://github.com/convertersystems/opc-ua-client 
-| UACL/CS | C# | LGPL | Client/Server | https://gitlab.com/falko.wiese/uacl_cs 
-| UACL/CPP | C++ | LGPL | Server | https://gitlab.com/falko.wiese/uacl_cpp 
+| UACL/CS | C# | LGPL | Client/Server (wrapper over proprietary sdk) | https://gitlab.com/falko.wiese/uacl_cs 
+| UACL/CPP | C++ | LGPL | Server(wrapper over proprietary sdk)| https://gitlab.com/falko.wiese/uacl_cpp 
