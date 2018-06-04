@@ -3,7 +3,7 @@
 `example: SUCCESS instead of 0x42` 
 * b) Using of tabs is prefer to use of spaces, since tab width is adjustable
 * c) Reusing of methods instead of writing down formulas is preferred
-Rewriting formulas without a comment is evil and should be refactored immedia	tely
+Rewriting formulas without a comment is evil and should be refactored immediately
 * d) C99-style comments are okay
 
 `example: //this is a comment` 
