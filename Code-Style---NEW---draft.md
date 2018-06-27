@@ -33,10 +33,10 @@ Pseudo-Packages' name should be using plural to focus on the consolidation aspec
 `examples: basictypes to aggregate all the hand coded basic types`	
 
 ### 2 Source file organization:
-* a) every file starts with a prefix ua_ followed by the package name
+1. every file starts with a prefix ua_ followed by the package name
  examples: `ua_encoder.c, ua_transport_binary.c, ua_basictypes.c`
-* b) source files are located in the /src folder
-* c) source files can be further aggreagated on the file-system level, e.g.
+1. source files are located in the /src folder
+1. source files can be further aggreagated on the file-system level, i.e.
 ```
 	/src/.
 		ua_encoder.c
@@ -48,8 +48,8 @@ Pseudo-Packages' name should be using plural to focus on the consolidation aspec
 	NOTE: file-system organization *is not* reflected in the source code
 
 ### 3 Header files
-* a) Header files are stored in the /include folder and have the same name as .c files
-* b) /include folder is a flattened /src folder e.g. it does not contain subdirectories
+1. Header files are stored in the /include folder and have the same name as .c files
+1. The /include folder is a flattened /src folder e.g. it does not contain subdirectories
 
 ### 4 Methods and instances
 1. Methods and instances are prefixed with UA_packageName
@@ -91,7 +91,7 @@ typedef enum {
 
 ### 8 Formatting
 1. Braces: Opening braces start on the same line as a function, if statement, etc. and the closing brace is placed on a separate line.
-   If the next keyword after a closing braces logically belongs to the previous keyword (e.g. if and else), the keyword is placed next to the closing brace on the same line with one space in between. Example:
+   If the next keyword after a closing braces logically belongs to the previous keyword (i.e. if and else), the keyword is placed next to the closing brace on the same line with one space in between. Example:
     ```
     if(a) {
         doSomething();
