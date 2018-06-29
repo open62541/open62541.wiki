@@ -17,3 +17,4 @@ We try to collaborate with them to exchange experiences and ideas.
 | opc-ua-client | C# | MIT | Client | https://github.com/convertersystems/opc-ua-client 
 | UACL/CS | C# | LGPL | Client/Server (wrapper over proprietary sdk) | https://gitlab.com/falko.wiese/uacl_cs 
 | UACL/CPP | C++ | LGPL | Server(wrapper over proprietary sdk)| https://gitlab.com/falko.wiese/uacl_cpp 
+| S2OPC | C | Apache | Client/Server| https://gitlab.com/systerel/S2OPC 
