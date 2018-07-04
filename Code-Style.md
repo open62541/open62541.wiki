@@ -75,7 +75,7 @@ Pseudo-Packages' name should be using plural to focus on the consolidation aspec
 	NOTE: file-system organization *is not* reflected in the source code
 
 ### 3 Header files
-1. Header files are stored in the /include folder and have the same name as .c files
+1. The header files for the public API are stored in the /include folder and have the same name as .c files
 1. The /include folder is a flattened /src folder e.g. it does not contain subdirectories
 
 ### 4 Methods and instances
