@@ -7,7 +7,34 @@ For example use `UA_STATUSCODE_BADINTERNALERROR` instead of `0x80020000`
      Try keeping functions short (about 20-30 lines, that way they will in most cases fit onto the screen).
      In case of simple switch statements for example this can be exceeded, but there is not much complexity that needs to be understood.
      Most of the time, if functions are longer than 30 lines, they can be refactored into smaller functions that make their intent clear.
-1. Use of comments [\[1\]](https://www.kernel.org/doc/Documentation/CodingStyle)
+1. Use of comments
+
+Use C-style comments as follows:
+
+```c
+/* Lorem ipsum dolor sit amet */
+
+/* Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy
+ * eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam
+ * voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita
+ * kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet. Lorem
+ * ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod
+ * tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua.
+ * At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd
+ * gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet. */
+```
+
+Note that public header files (in the /include directory) use comments beginning with a double-star to generate documentation. Just follow along the formatting that is already in place.
+
+```c
+/** This is documentation */
+```
+
+Every (good) editor can reflow comments for nice formatting.
+
+Do not use C++ comments (double-slash `//`).
+
+See the following general rules for comments: [\[1\]](https://www.kernel.org/doc/Documentation/CodingStyle)
 > Comments are good, but there is also a danger of over-commenting.  NEVER
 > try to explain HOW your code works in a comment: it's much better to
 > write the code so that the _working_ is obvious, and it's a waste of
