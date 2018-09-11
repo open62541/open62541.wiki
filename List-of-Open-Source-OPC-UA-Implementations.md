@@ -18,4 +18,4 @@ We try to collaborate with them to exchange experiences and ideas.
 | UACL/CS | C# | LGPL | Client/Server (wrapper over proprietary sdk) | https://gitlab.com/falko.wiese/uacl_cs 
 | UACL/CPP | C++ | LGPL | Server(wrapper over proprietary sdk)| https://gitlab.com/falko.wiese/uacl_cpp 
 | S2OPC | C | Apache | Client/Server| https://gitlab.com/systerel/S2OPC 
-| OPC UA Player | Java | Server Simulation | https://github.com/MileBuurmeijer/OPCUA-Player
+| OPC UA Player | Java | MIT | Server Simulation | https://github.com/MileBuurmeijer/OPCUA-Player
