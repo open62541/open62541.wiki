@@ -11,10 +11,11 @@ We try to collaborate with them to exchange experiences and ideas.
 | OpenOpcUa              | C++        | Cecill-C, source code access costs a one-time fee for non commercial use and a paid support and maintenance for commercial use.                                          | Client and Server    | http://www.openopcua.org/                                                                                                                        |
 | OpenScada UA Interface | C++        | GPL                                                                                     | Server               | [http://oscada.org/websvn/...](http://oscada.org/websvn/filedetails.php?repname=OpenSCADA&path=%2Ftrunk%2FOpenSCADA%2Fsrc%2Fmoduls%2Fdaq%2FOPC_UA%2FlibOPC_UA%2FlibOPC_UA.h) |
 | ASNeG | C++        | Apache | Server and Client              | [Git Repository](https://81.169.197.52:8443/tree/OpcUaStack.git/master/src) |
-| Eclipse Milo           | Java       | Eclipse Public License | Stack / Client / Server | https://github.com/eclipse/milo  
+| Eclipse Milo           | Java       | Eclipse Public License | Stack / Client / Server |  https://github.com/eclipse/milo  
 | opcua4j                | Java       | Creative Commons 3.0 BY-SA, depends on redistributable jar-files from the OPC Foundation | Server               | https://code.google.com/p/opcua4j/                                                                                                               
 | uaf            | C++/Python       | GNU Lesser General Public License                                                                                   | Client (wrapper over proprietary sdk)  | https://github.com/uaf/uaf 
 | opc-ua-client | C# | MIT | Client | https://github.com/convertersystems/opc-ua-client 
 | UACL/CS | C# | LGPL | Client/Server (wrapper over proprietary sdk) | https://gitlab.com/falko.wiese/uacl_cs 
 | UACL/CPP | C++ | LGPL | Server(wrapper over proprietary sdk)| https://gitlab.com/falko.wiese/uacl_cpp 
 | S2OPC | C | Apache | Client/Server| https://gitlab.com/systerel/S2OPC 
+| OPC UA Player | Java | Server Simulation | https://github.com/MileBuurmeijer/OPCUA-Player
