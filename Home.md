@@ -16,3 +16,6 @@
 * [Git-Commit-Hygiene](Git-Commit-Hygiene)
   * [How to squash commits for pull requests](https://robots.thoughtbot.com/git-interactive-rebase-squash-amend-rewriting-history)
 * [Project infrastructure](Project-infrastructure)
+
+## Language Bindings
+* TCL: http://www.androwish.org/index.html/dir?ci=14776af02a89dace&name=jni/topcua
