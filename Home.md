@@ -1,6 +1,6 @@
 ### Documentation
-- [0.2 HTML](http://open62541.org/doc/current/)
-- [0.2 PDF](http://open62541.org/doc/open62541-current.pdf)
+- [Current HTML](http://open62541.org/doc/current/)
+- [Current PDF](http://open62541.org/doc/open62541-current.pdf)
 
 ### Found an issue?
 * [Writing Good Issue Reports](Writing-Good-Issue-Reports)
