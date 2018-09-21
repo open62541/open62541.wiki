@@ -1,7 +1,10 @@
-# Own Papers
+# Academic Papers
 * Sten Grüner, Julius Pfrommer, Florian Palm - **A RESTful extension of OPC UA**. In: WFCS 2015 [[link](http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=7160557)][[pdf](http://ies.anthropomatik.kit.edu/ies/download/publ/ies_2015_restful_opc_ua.pdf)]
 * Florian Palm, Sten Grüner, Julius Pfrommer, Markus Graube, Leon Urbas - **Open source as enabler for OPC UA in industrial automation**. In: ETFA 2015 [[link](http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=7301562)]
 * Florian Palm, Sten Grüner, Julius Pfrommer, Markus Graube, Leon Urbas - **open62541 – der offene OPC UA Stack**. In: KommA 2014 [[pdf](http://akme-a2.iosb.fraunhofer.de/EatThisGoogleScholar/d/2014_open62541%20-%20der%20offene%20OPC%20UA%20Stack.pdf)]
+
+# Project Reports
+* [OpenMOS Project Deliverable: Assessment of Current Service Bus Technologies](https://www.openmos.eu/documents/11/D3.2_-_Assessment_of_Current_Service_Bus_Technologies.pdf)
 
 # Products
 * Steinhoff Automation - [OPC UA Client Function Block Library](http://www.steinhoff.de/?OPC_UA_Client) 
