@@ -16,6 +16,9 @@
 ### Language Bindings
 * TCL Bindings: http://www.androwish.org/index.html/dir?ci=trunk&name=jni/topcua
 
+### Platform Support
+* OPC UA PubSub on the ESP32 with open62541: https://github.com/cmbahadir/opcua-pubsub-esp32
+
 ### [References to open62541](References-to-open62541)
 
 ### [Projects using open62541](Open-Source-Projects-using-open62541)
