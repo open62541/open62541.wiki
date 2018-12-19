@@ -13,6 +13,10 @@
   * [How to squash commits for pull requests](https://robots.thoughtbot.com/git-interactive-rebase-squash-amend-rewriting-history)
 * [Project infrastructure](Project-infrastructure)
 
+### Documentation for Developers
+
+* [Creating a new release](Creating-a-new-release)
+
 ### Language Bindings
 * TCL Bindings: http://www.androwish.org/index.html/dir?ci=trunk&name=jni/topcua
 
