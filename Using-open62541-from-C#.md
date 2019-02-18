@@ -114,6 +114,8 @@ static void LOG_LEVEL_2(UA_LogLevel level, UA_LogCategory category, const char *
     case UA_LOGCATEGORY_SERVER:         text += "server"; break;
     case UA_LOGCATEGORY_CLIENT:         text += "client"; break;
     case UA_LOGCATEGORY_USERLAND:       text += "userland"; break;
+    case UA_LOGCATEGORY_SECURITYPOLICY: text += "security policy"; break;
+    default: text += "unknown category"; break;
     }
     text += "] " + gcnew String(msg);
 
