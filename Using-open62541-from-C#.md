@@ -131,14 +131,11 @@ static void LOG_LEVEL_2(UA_LogLevel level, UA_LogCategory category, const char *
 
 #pragma unmanaged // Remove warning C4793: 'anonymous namespace' for LOGGER
 #pragma warning(disable: 4996) // Disable deprecation (vsnprintf function)
-static void LOG_LEVEL_1(UA_LogLevel level, UA_LogCategory category, const char *format, ...)
+static void LOG_LEVEL_1(void *logContext, UA_LogLevel level, UA_LogCategory category, const char * msg, va_list args)
 {
   char buffer[BUFFER_LENGTH];
-  va_list args;
-  va_start(args, format);
-  vsnprintf(buffer, BUFFER_LENGTH, format, args);
+  vsnprintf(buffer, BUFFER_LENGTH, msg, args);
   LOG_LEVEL_2(level, category, buffer);
-  va_end(args);
 }
 #pragma warning(default: 4996) // Restore deprecation
 #pragma managed
@@ -175,7 +172,7 @@ bool LibOpen62541::Connect(String^ hostAddress)
 {
   // Client configuration and creation
   if (!m_client) {
-    m_client = UA_Client_new(UA_ClientConfig_standard, LOG_LEVEL_1);
+    m_client = UA_Client_new();
     if (m_client == NULL) {
       m_log->Error("Failed to create a client");
       return false;
@@ -184,8 +181,12 @@ bool LibOpen62541::Connect(String^ hostAddress)
   
   // Connection if necessary
   if (m_client && !m_connected) {
-    UA_StatusCode retVal = UA_Client_connect(m_client, ClientNetworkLayerTCP_connect,
-      (char *)ConvertToStandardString(hostAddress).c_str());
+    // Default configuration
+    UA_ClientConfig *cc = UA_Client_getConfig(m_client);
+    UA_ClientConfig_setDefault(cc);
+    cc->logger.log = &LOG_LEVEL_1;
+
+    UA_StatusCode  retVal = UA_Client_connect(m_client, (char *)ConvertToStandardString(m_hostAddress).c_str());
     if (retVal == UA_STATUSCODE_GOOD) {
       m_connected = true;
       m_log->Info("Connection to " + hostAddress + " => success");
