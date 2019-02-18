@@ -110,10 +110,12 @@ static void LOG_LEVEL_2(UA_LogLevel level, UA_LogCategory category, const char *
     // Preparation of the message
     String ^text = "[Open62541, ";
     switch (category) {
-    case UA_LOGCATEGORY_COMMUNICATION:  text += "communication"; break;
-    case UA_LOGCATEGORY_SERVER:         text += "server"; break;
-    case UA_LOGCATEGORY_CLIENT:         text += "client"; break;
-    case UA_LOGCATEGORY_USERLAND:       text += "userland"; break;
+    case UA_LOGCATEGORY_NETWORK: text += "network"; break;
+    case UA_LOGCATEGORY_SECURECHANNEL: text += "secure channel";  break;
+    case UA_LOGCATEGORY_SESSION: text += "session"; break;
+    case UA_LOGCATEGORY_SERVER: text += "server"; break;
+    case UA_LOGCATEGORY_CLIENT: text += "client"; break;
+    case UA_LOGCATEGORY_USERLAND: text += "userland"; break;
     case UA_LOGCATEGORY_SECURITYPOLICY: text += "security policy"; break;
     default: text += "unknown category"; break;
     }
