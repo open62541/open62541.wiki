@@ -19,3 +19,4 @@ We try to collaborate with them to exchange experiences and ideas.
 | UACL/CPP | C++ | LGPL | Server(wrapper over proprietary sdk)| https://gitlab.com/falko.wiese/uacl_cpp 
 | S2OPC | C | Apache | Client/Server| https://gitlab.com/systerel/S2OPC 
 | OPC UA Player | Java | MIT | Server Simulation | https://github.com/MileBuurmeijer/OPCUA-Player
+| opcua | Rust | [MPL-2.0](https://opensource.org/licenses/MPL-2.0) | Client and Server | https://github.com/locka99/opcua
