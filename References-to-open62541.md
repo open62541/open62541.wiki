@@ -7,7 +7,27 @@
 * [OpenMOS Project Deliverable: Assessment of Current Service Bus Technologies](https://www.openmos.eu/documents/11/D3.2_-_Assessment_of_Current_Service_Bus_Technologies.pdf)
 
 # Products
-* Steinhoff Automation - [OPC UA Client Function Block Library](http://www.steinhoff.de/?OPC_UA_Client) 
+- Steinhoff Automation - [OPC UA Client Function Block Library](http://www.steinhoff.de/?OPC_UA_Client) 
+
+- [URcaps OPC UA](https://www.universal-robots.com/plus/software/opc-ua-clientserver/), Commercial  
+  Adds OPC UA Client and Server functionality to Universal Robots.  
+
+# Open Source Projects using open62541
+
+- [Cern LHC](https://github.com/quasar-team/quasar), LGPL  
+  Quick opcUA Server generAtion fRamework. open62541 is used as the link between the Scada layer and CANopen.
+  See also [https://opcconnect.opcfoundation.org/2015/06/opc-news/](https://opcconnect.opcfoundation.org/2015/06/opc-news/)
+
+- [ChimeraTK, DESY / HZDR Accelerator](https://github.com/ChimeraTK), LGPL
+  Control system and Hardware Interface with Mapped and Extensible Register-based device Abstraction Tool Kit. ChimeraTK Framework uses open62541
+
+- [Eclipse 4diac](https://www.eclipse.org/4diac/), Eclipse Public License  
+  Open source infrastructure for distributed industrial process measurement and control systems based on the IEC61499 standard.  
+  open62541 is the basis for OPC UA function blocks.
+
+- [Qt OPC UA](https://doc-snapshots.qt.io/qtopcua/index.html), Qt License (LGPL, GPL)  
+  Qt API to interact with OPC UA on top of a 3rd party OPC UA stack.  
+  open62541 is one of the supported OPC UA stacks
 
 # Press
 * DIN/DKE - **German Standardization Reoadmap Industry 4.0 - Version 2**, 27.01.2016 [[pdf](https://www.dke.de/de/std/Documents/RM_Industrie%2040_V2_EN.pdf)]
