@@ -2,6 +2,9 @@
 * Sten Grüner, Julius Pfrommer, Florian Palm - **A RESTful extension of OPC UA**. In: WFCS 2015 [[link](http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=7160557)][[pdf](http://ies.anthropomatik.kit.edu/ies/download/publ/ies_2015_restful_opc_ua.pdf)]
 * Florian Palm, Sten Grüner, Julius Pfrommer, Markus Graube, Leon Urbas - **Open source as enabler for OPC UA in industrial automation**. In: ETFA 2015 [[link](http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=7301562)]
 * Florian Palm, Sten Grüner, Julius Pfrommer, Markus Graube, Leon Urbas - **open62541 – der offene OPC UA Stack**. In: KommA 2014 [[pdf](http://akme-a2.iosb.fraunhofer.de/EatThisGoogleScholar/d/2014_open62541%20-%20der%20offene%20OPC%20UA%20Stack.pdf)]
+)]
+* Stefan Profanter, Kirill Dorofeev, Alois Zoitl und Alois Knoll. OPC UA for Plug & Produce: Automatic Device Discovery using LDS-ME. In Proceedings of the IEEE International Conference on Emerging Technologies And Factory Automation (ETFA), Limassol, Cyprus, 2017. [[pdf](https://mediatum.ub.tum.de/doc/1375255/652611.pdf)]
+* Stefan Profanter, Ayhun Tekat, Kirill Dorofeev, Markus Rickert und Alois Knoll. **OPC UA versus ROS, DDS, and MQTT: Performance Evaluation of Industry 4.0 Protocols**. In Proceedings of the IEEE International Conference on Industrial Technology (ICIT), Melbourne, Australia, 2019. [[pdf](https://mediatum.ub.tum.de/doc/1470362/096544428163.pdf
 
 # Project Reports
 * [OpenMOS Project Deliverable: Assessment of Current Service Bus Technologies](https://www.openmos.eu/documents/11/D3.2_-_Assessment_of_Current_Service_Bus_Technologies.pdf)
@@ -25,9 +28,16 @@
   Open source infrastructure for distributed industrial process measurement and control systems based on the IEC61499 standard.  
   open62541 is the basis for OPC UA function blocks.
 
+- [QUaServer](https://github.com/juangburgos/QUaServer), MIT License  
+  Qt based library that provides a C++ wrapper for the open62541 library, and abstraction for the OPC UA Server API.
+
 - [Qt OPC UA](https://doc-snapshots.qt.io/qtopcua/index.html), Qt License (LGPL, GPL)  
   Qt API to interact with OPC UA on top of a 3rd party OPC UA stack.  
   open62541 is one of the supported OPC UA stacks
+
+# Blog Posts
+
+- General Blog about OPC UA and specific topics on open62541: https://opcua.rocks/
 
 # Press
 * DIN/DKE - **German Standardization Reoadmap Industry 4.0 - Version 2**, 27.01.2016 [[pdf](https://www.dke.de/de/std/Documents/RM_Industrie%2040_V2_EN.pdf)]
