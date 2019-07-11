@@ -4,7 +4,7 @@
 * Florian Palm, Sten Grüner, Julius Pfrommer, Markus Graube, Leon Urbas - **open62541 – der offene OPC UA Stack**. In: KommA 2014 [[pdf](http://akme-a2.iosb.fraunhofer.de/EatThisGoogleScholar/d/2014_open62541%20-%20der%20offene%20OPC%20UA%20Stack.pdf)]
 )]
 * Stefan Profanter, Kirill Dorofeev, Alois Zoitl und Alois Knoll. OPC UA for Plug & Produce: Automatic Device Discovery using LDS-ME. In Proceedings of the IEEE International Conference on Emerging Technologies And Factory Automation (ETFA), Limassol, Cyprus, 2017. [[pdf](https://mediatum.ub.tum.de/doc/1375255/652611.pdf)]
-* Stefan Profanter, Ayhun Tekat, Kirill Dorofeev, Markus Rickert und Alois Knoll. **OPC UA versus ROS, DDS, and MQTT: Performance Evaluation of Industry 4.0 Protocols**. In Proceedings of the IEEE International Conference on Industrial Technology (ICIT), Melbourne, Australia, 2019. [[pdf](https://mediatum.ub.tum.de/doc/1470362/096544428163.pdf
+* Stefan Profanter, Ayhun Tekat, Kirill Dorofeev, Markus Rickert und Alois Knoll. **OPC UA versus ROS, DDS, and MQTT: Performance Evaluation of Industry 4.0 Protocols**. In Proceedings of the IEEE International Conference on Industrial Technology (ICIT), Melbourne, Australia, 2019. [[pdf](https://mediatum.ub.tum.de/doc/1470362/096544428163.pdf)]
 
 # Project Reports
 * [OpenMOS Project Deliverable: Assessment of Current Service Bus Technologies](https://www.openmos.eu/documents/11/D3.2_-_Assessment_of_Current_Service_Bus_Technologies.pdf)
