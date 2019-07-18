@@ -25,4 +25,4 @@
 
 ### [References to open62541](References-to-open62541)
 
-### [Projects using open62541](References-to-open62541)
+### [Projects using open62541](References-to-open62541#products)
