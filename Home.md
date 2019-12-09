@@ -26,3 +26,10 @@
 ### [References to open62541](References-to-open62541)
 
 ### [Projects using open62541](References-to-open62541#products)
+
+### FAQ
+
+**How do I access the IP address from the AccessControl plugin?**
+
+There is no clear-cut answer. The IP address comes from the network layer which can change between architectures.
+For a given architecture, you can access the IP address following the changes described in #3303.
