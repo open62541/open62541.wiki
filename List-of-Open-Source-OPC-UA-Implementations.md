@@ -22,3 +22,4 @@ We try to collaborate with them to exchange experiences and ideas.
 | opcua | Rust | [MPL-2.0](https://opensource.org/licenses/MPL-2.0) | Client and Server | https://github.com/locka99/opcua
 | opcua | Golang| MIT | Client | https://github.com/gopcua/opcua
 | LibUA| C# | Apache 2.0 | Client + Server | https://github.com/nauful/LibUA
+| opcua | TypeScript | MIT | Client | https://github.com/HBM/opcua
