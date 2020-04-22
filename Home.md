@@ -16,6 +16,7 @@
 ### Documentation for Developers
 
 * [Creating a new release](Creating-a-new-release)
+* [IDE Support](IDE-Support)
 
 ### Language Bindings
 * TCL Bindings: http://www.androwish.org/index.html/dir?ci=trunk&name=jni/topcua
