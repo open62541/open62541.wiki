@@ -21,7 +21,7 @@ Download the file [cmake-variants.yaml](https://gist.github.com/saukijan/c8a8a7e
 ![CMake Variant Support for Visual Studio Code]( https://user-images.githubusercontent.com/15049512/79779614-f0d42c00-833a-11ea-9b10-233aa7d21904.gif)
 
 ## Supported options
-Due to limitations with CMake Tools Variant I reduced the available options to the following: 
+Due to limitations with CMake Tools Variant we reduced the available options to the following: 
 
 * buildType
   * Debug - sets `UA_DEBUG`, `UA_BUILD_UNIT_TESTS`, `UA_ENABLE_COVERAGE`, `UA_ENABLE_DETERMINISTIC_RNG`, `UA_ENABLE_UNIT_TESTS_MEMCHECK`
@@ -62,4 +62,4 @@ Due to limitations with CMake Tools Variant I reduced the available options to t
 
 ### Development/Maintenance
 
-It is always possible to expand the given `.vscode/cmake-variants.yaml` file and add options as needed, however as of current CMake Tools Variant Implementation, I would not recommend it, since already there are 19440 different variations.  Furthermore this file is prone to breaking, when the options defined inside `CMakeLists.txt` are changed, specifically their naming. 
+It is always possible to expand the given `.vscode/cmake-variants.yaml` file and add options as needed, however as of current CMake Tools Variant Implementation, we would not recommend it, since already there are 19440 different variations.  Furthermore this file is prone to breaking, when the options defined inside `CMakeLists.txt` are changed, specifically their naming, please make sure that all of he options in this file are defined as it is inside [CMakeLists.txt](https://github.com/open62541/open62541/blob/master/CMakeLists.txt) 
