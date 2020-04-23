@@ -16,7 +16,7 @@ Since open62541 project has a vast array of CMake Options that control the compi
 * [Cmake Tools Extention](https://marketplace.visualstudio.com/items?itemName=ms-vscode.cmake-tools)
 * [YAML Extention](https://marketplace.visualstudio.com/items?itemName=redhat.vscode-yaml)
 
-Download the file [Link to cmake-variants.yaml file here] and save it in your project under `.vscode/` directory. Then use your Command Pallet to call a new task `CMake: Select Variant`, this will prompt you to choose a configuration from a list. To narrow down the selections, you can type the chosen settings. 
+Download the file [cmake-variants.yaml](https://gist.github.com/saukijan/c8a8a7e153ed8e55e1f402c6a8f677c2) and save it in your project under `.vscode/` directory. Then use your Command Pallet to call a new task `CMake: Select Variant`, this will prompt you to choose a configuration from a list. To narrow down the selections, you can type the chosen settings. 
 
 ![CMake Variant Support for Visual Studio Code]( https://user-images.githubusercontent.com/15049512/79779614-f0d42c00-833a-11ea-9b10-233aa7d21904.gif)
 
