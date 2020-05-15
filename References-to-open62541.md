@@ -24,6 +24,10 @@
   Open source infrastructure for distributed industrial process measurement and control systems based on the IEC61499 standard.  
   open62541 is the basis for OPC UA function blocks.
 
+- [Perl XS wrapper](https://metacpan.org/pod/OPCUA::Open62541), same License as Perl 5
+  The OPCUA::Open62541 module provides a Perl interface to the C functions and data structures of open62541.
+  This is still work in progress.
+
 - [QUaServer](https://github.com/juangburgos/QUaServer), MIT License  
   Qt based library that provides a C++ wrapper for the open62541 library, and abstraction for the OPC UA Server API.
 
