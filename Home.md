@@ -18,6 +18,9 @@
 * [Creating a new release](Creating-a-new-release)
 * [IDE Support](IDE-Support)
 
+### Third Party Tools for open62541
+* XML NodeSet Loader: https://github.com/matkonnerth/nodesetLoader
+
 ### Language Bindings
 * TCL Bindings: http://www.androwish.org/index.html/dir?ci=trunk&name=jni/topcua
 
