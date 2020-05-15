@@ -17,14 +17,14 @@
   Quick opcUA Server generAtion fRamework. open62541 is used as the link between the Scada layer and CANopen.
   See also [https://opcconnect.opcfoundation.org/2015/06/opc-news/](https://opcconnect.opcfoundation.org/2015/06/opc-news/)
 
-- [ChimeraTK, DESY / HZDR Accelerator](https://github.com/ChimeraTK), LGPL
+- [ChimeraTK, DESY / HZDR Accelerator](https://github.com/ChimeraTK), LGPL  
   Control system and Hardware Interface with Mapped and Extensible Register-based device Abstraction Tool Kit. ChimeraTK Framework uses open62541
 
 - [Eclipse 4diac](https://www.eclipse.org/4diac/), Eclipse Public License  
   Open source infrastructure for distributed industrial process measurement and control systems based on the IEC61499 standard.  
   open62541 is the basis for OPC UA function blocks.
 
-- [Perl XS wrapper](https://metacpan.org/pod/OPCUA::Open62541), same License as Perl 5
+- [Perl XS wrapper](https://metacpan.org/pod/OPCUA::Open62541), same License as Perl 5  
   The OPCUA::Open62541 module provides a Perl interface to the C functions and data structures of open62541.
   This is still work in progress.
 
