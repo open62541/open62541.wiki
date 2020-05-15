@@ -23,6 +23,7 @@
 
 ### Language Bindings
 * TCL Bindings: http://www.androwish.org/index.html/dir?ci=trunk&name=jni/topcua
+* Perl Bindings: https://metacpan.org/release/OPCUA-Open62541
 
 ### Platform Support
 * OPC UA PubSub on the ESP32 with open62541: https://github.com/cmbahadir/opcua-pubsub-esp32
