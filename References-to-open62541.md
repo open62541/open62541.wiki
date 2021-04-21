@@ -12,6 +12,9 @@
   Adds OPC UA Client and Server functionality to Universal Robots.  
 
 # Open Source Projects using open62541
+- [open62541-compat](https://github.com/quasar-team/open62541-compat), LGPL
+Adapts open62541 to Unified Automation C++ OPCUA Server API such that software written on top of the UASDK can
+run using open62541-compat and open62541. Of course it does not cover the whole UA-SDK API but a lot is done already.
 
 - [Cern LHC](https://github.com/quasar-team/quasar), LGPL  
   Quick opcUA Server generAtion fRamework. open62541 is used as the link between the Scada layer and CANopen.
