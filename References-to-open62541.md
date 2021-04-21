@@ -16,9 +16,9 @@
 Adapts open62541 to Unified Automation C++ OPCUA Server API such that software written on top of the UASDK can
 run using open62541-compat and open62541. Of course it does not cover the whole UA-SDK API but a lot is done already.
 
-- [Cern LHC](https://github.com/quasar-team/quasar), LGPL  
-  Quick opcUA Server generAtion fRamework. open62541 is used as the link between the Scada layer and CANopen.
-  See also [https://opcconnect.opcfoundation.org/2015/06/opc-news/](https://opcconnect.opcfoundation.org/2015/06/opc-news/)
+- [CERN Large Hadron Collider (LHC) Experiments control](https://github.com/quasar-team/quasar), LGPL  
+Many OPCUA clients and servers run using open62541. The servers and clients are built using quasar (Quick OPCUA Server generation framework)
+for which open62541 is one of "built-in" OPCUA providers. See: [https://github.com/quasar-team/quasar/wiki]
 
 - [ChimeraTK, DESY / HZDR Accelerator](https://github.com/ChimeraTK), LGPL  
   Control system and Hardware Interface with Mapped and Extensible Register-based device Abstraction Tool Kit. ChimeraTK Framework uses open62541
