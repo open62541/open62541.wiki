@@ -153,7 +153,7 @@ typedef enum {
 1. Do not place spaces within parentheses.
 1. Place a space before, but not after a pointer symbol (*). Example: `const int *const **const myPtr;`
 
-If you are using CLion you can configure your IDE by importing [this scheme](https://gist.github.com/Infinity95/c5c743180b447863aff9e5c76dfde0bb).
+If you are using CLion you can configure your IDE by importing [this scheme](https://gist.github.com/mlgiraud/c5c743180b447863aff9e5c76dfde0bb).
 ### 9 Tests
 1. tests are contained in /tests dir and start with check_ prefix followed by a package name (corresponding .c file)
 
