@@ -23,3 +23,4 @@ We try to collaborate with them to exchange experiences and ideas.
 | opcua | Golang| MIT | Client | https://github.com/gopcua/opcua
 | LibUA| C# | Apache 2.0 | Client + Server | https://github.com/nauful/LibUA
 | opcua | TypeScript | MIT | Client | https://github.com/HBM/opcua
+| Apache PLC4X | Java | Apache | Client | https://plc4x.apache.org/users/protocols/opc-ua.html (prior PLC4X release 0.9 it was wrapper around Eclipse Milo. Starting from 0.9 it is standalone client implementation)
