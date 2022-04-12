@@ -1,3 +1,5 @@
+[![Stand With Ukraine](https://raw.githubusercontent.com/vshymanskyy/StandWithUkraine/main/banner2-direct.svg)](https://standwithukraine.pp.ua)
+
 ### Documentation
 - [Current HTML](http://open62541.org/doc/current/)
 - [Current PDF](http://open62541.org/doc/open62541-current.pdf)
