@@ -38,6 +38,10 @@ for which open62541 is one of "built-in" OPCUA providers.
   Qt API to interact with OPC UA on top of a 3rd party OPC UA stack.  
   open62541 is one of the supported OPC UA stacks
 
+- [topcua](https://www.androwish.org/home/wiki?name=topcua), BSD License  
+  A proof-of-concept binding to Tcl plus some tools around it,
+  see the wiki page [topcua](https://wiki.tcl-lang.org/page/topcua) for example use.
+
 # Academic Papers
 * Sten Grüner, Julius Pfrommer, Florian Palm - **A RESTful extension of OPC UA**. In: WFCS 2015 [[link](http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=7160557)][[pdf](http://ies.anthropomatik.kit.edu/ies/download/publ/ies_2015_restful_opc_ua.pdf)]
 * Florian Palm, Sten Grüner, Julius Pfrommer, Markus Graube, Leon Urbas - **Open source as enabler for OPC UA in industrial automation**. In: ETFA 2015 [[link](http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=7301562)]
