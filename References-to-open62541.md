@@ -39,7 +39,7 @@ for which open62541 is one of "built-in" OPCUA providers.
   open62541 is one of the supported OPC UA stacks
 
 - [topcua](https://www.androwish.org/home/wiki?name=topcua), BSD License  
-  A proof-of-concept binding to Tcl plus some tools around it,
+  A proof-of-concept binding to [Tcl](https://www.tcl-lang.org) plus some tools around it,
   see the wiki page [topcua](https://wiki.tcl-lang.org/page/topcua) for example use.
 
 # Academic Papers
