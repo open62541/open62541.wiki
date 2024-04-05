@@ -42,6 +42,10 @@ for which open62541 is one of "built-in" OPCUA providers.
   A proof-of-concept binding to [Tcl](https://www.tcl-lang.org/) plus some tools around it,
   see the wiki page [topcua](https://wiki.tcl-lang.org/page/topcua) for example use.
 
+- [open62541-nodeset-exporter](https://github.com/xydan83/open62541-nodeset-exporter), MPL2.0 License  
+  A C++ 20 project for exporting a nodeset to xml and other formats. The nodesetexporter library uses Open62541, collects the required data from the OPC UA server and converts this data into an XML export file or out buffer.
+
+
 # Academic Papers
 * Sten Grüner, Julius Pfrommer, Florian Palm - **A RESTful extension of OPC UA**. In: WFCS 2015 [[link](http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=7160557)][[pdf](http://ies.anthropomatik.kit.edu/ies/download/publ/ies_2015_restful_opc_ua.pdf)]
 * Florian Palm, Sten Grüner, Julius Pfrommer, Markus Graube, Leon Urbas - **Open source as enabler for OPC UA in industrial automation**. In: ETFA 2015 [[link](http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=7301562)]
